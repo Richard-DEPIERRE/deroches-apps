@@ -424,7 +424,8 @@ goes in with copies of the mileage log. HMRC says each log must show:
 - **the postcode where every journey started**;
 - **the postcode where every journey ended**.
 
-If you have more than one job, HMRC asks for a separate log for each. A claim also says which job the miles were for and
+If you have more than one job, HMRC asks for a separate log for each. A
+[mileage log template with these columns](/en/guides/hmrc-mileage-log/) shows one line per journey. A claim also says which job the miles were for and
 whether the employer paid anything towards them, with evidence of how much.
 
 On how long to keep them: HMRC's guide 490 (chapter 12) says employees who claim tax relief keep their records for **at
