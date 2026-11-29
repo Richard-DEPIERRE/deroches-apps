@@ -102,7 +102,8 @@ sources:
     supports: >-
       "There are no rules on how you must keep records. You can keep them on paper, digitally or as part of a software
       program (like book-keeping software)." "HMRC can charge you a penalty if your records are not accurate, complete
-      and readable." How long: "Tax returns sent on or before the deadline: You should keep your records for at least 22
+      and readable." How long: "You must keep records about your business income and costs for longer if you're
+      self-employed" (a warning linking to the self-employed records page). "Tax returns sent on or before the deadline: You should keep your records for at least 22
       months after the end of the tax year the tax return is for." "Tax returns sent after the deadline: You should keep
       your records for at least 15 months after you sent the tax return."
   - title: "Business records if you're self-employed"
@@ -184,11 +185,11 @@ citations:
     sources: [12]
     recheck: 2027-04-06
     checked: 2026-11-29 by content-editor
-  - claim: 'Keep: employee claiming tax relief, at least 22 months after the end of the tax year (guide 490); Self Assessment return on time, at least 22 months after the end of the tax year; late, at least 15 months after sending it; self-employed, at least 5 years after the 31 January submission deadline (more than 4 years late: 15 months after sending). Example: 2025 to 2026 online return due 31 January 2027, so self-employed records kept until at least the end of January 2032.'
+  - claim: 'Keep: employee claiming tax relief, at least 22 months after the end of the tax year (guide 490); anyone else (not self-employed) sending a Self Assessment return on time, at least 22 months after the end of the tax year; late, at least 15 months after sending it; self-employed, at least 5 years after the 31 January submission deadline (more than 4 years late: 15 months after sending). Example: 2025 to 2026 online return due 31 January 2027, so self-employed records kept until at least the end of January 2032.'
     topic: tax
     period: no figure; example for the tax year 2025 to 2026
     sources: [8, 9, 10, 11]
-    note: '490 ch.12 and the gov.uk records page are separate HMRC publications with different wording; the 5-year rule has one source (gov.uk self-employed records), no second independent one found on gov.uk. 31 January 2027 + 5 years = 31 January 2032, the same form as gov.uk''s own example (2022 to 2023, deadline 31 January 2024, end of January 2029).'
+    note: '490 ch.12 and the gov.uk records page are separate HMRC publications with different wording. The 22-month and 15-month Self Assessment rows exclude the self-employed: the gov.uk records page says self-employed business records are kept for longer and links to the 5-year page (re-read 2026-11-29 after the stage-1 review). The 5-year rule has one source (gov.uk self-employed records), no second independent one found on gov.uk. 31 January 2027 + 5 years = 31 January 2032, the same form as gov.uk''s own example (2022 to 2023, deadline 31 January 2024, end of January 2029).'
     recheck: 2027-11-29
     checked: 2026-11-29 by content-editor
   - claim: 'Roulekm keeps each trip with date, from, to (free text, so postcodes can be typed), business purpose and distance, per vehicle, with optional odometer readings; a UK vehicle''s year is the tax year from 6 April, totalled at HMRC''s rates; Pro exports a PDF log (date, from, to, purpose, odometer, distance, month by month) and a CSV (adds vehicle, rate system, unit, odometer start and end); no passenger rate, no receipts, nothing sent to HMRC, not Making Tax Digital software.'
@@ -292,8 +293,8 @@ year, are in [HMRC mileage rates for every vehicle and case](/en/guides/hmrc-mil
 | Who | Keep it for at least | Source (read 29 November 2026) |
 | --- | -------------------- | ------------------------------ |
 | Employee claiming tax relief | 22 months after the end of the tax year it applies to | HMRC guide 490, chapter 12 (12.1) |
-| Anyone sending a Self Assessment return on time | 22 months after the end of the tax year the return is for | gov.uk, "Keeping your pay and tax records" |
-| Anyone sending a Self Assessment return late | 15 months after sending the return | gov.uk, "Keeping your pay and tax records" |
+| Anyone else (not self-employed) sending a Self Assessment return on time | 22 months after the end of the tax year the return is for | gov.uk, "Keeping your pay and tax records" |
+| Anyone else (not self-employed) sending a Self Assessment return late | 15 months after sending the return | gov.uk, "Keeping your pay and tax records" |
 | Sole trader or partner | 5 years after the 31 January submission deadline of the tax year | gov.uk, "Business records if you're self-employed" |
 
 An example for a sole trader: the online return for the 2025 to 2026 tax year is due by 31 January 2027, so its records,
