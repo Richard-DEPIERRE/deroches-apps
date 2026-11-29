@@ -499,7 +499,8 @@ Insurance, or for passenger payments below 5p. How it's worked out, how to claim
   the payment comes shortly after the tax year ends for administrative reasons.
 - **What to keep.** HMRC's guide 490 (chapter 12) lists, for employees: the details of claims you made to your employer
   and the receipts behind them (unless your employer holds them), your own mileage records, and the P11D details of any
-  expenses payments.
+  expenses payments. [What a mileage log for HMRC shows](/en/guides/hmrc-mileage-log/), with a template, is in a
+  separate guide.
 - **How long.** The same chapter says that an employee who claims tax relief keeps the records for at least 22 months
   after the end of the tax year they apply to. The relief guide linked above covers the claim itself.
 

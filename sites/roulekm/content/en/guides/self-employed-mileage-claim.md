@@ -464,7 +464,7 @@ the partnership's tax returns and keeps the business records, and each partner a
 gov.uk asks you to keep records of your business miles for your vehicles. HMRC's manual says it's "important that a
 contemporaneous record of business mileage is maintained to support any claim using the flat rate": a record kept as
 you go. A log with the date, where each journey started and ended, its business purpose and the miles makes each trip
-easy to check. If you claim actual costs, keep the receipts and other proof of what you spent.
+easy to check: there is a [mileage log template for HMRC](/en/guides/hmrc-mileage-log/) to copy. If you claim actual costs, keep the receipts and other proof of what you spent.
 
 **How long:** gov.uk says you "must keep your records for at least 5 years after the 31 January submission deadline of
 the relevant tax year". For the 2025 to 2026 return, due by 31 January 2027, that is until at least the end of January
