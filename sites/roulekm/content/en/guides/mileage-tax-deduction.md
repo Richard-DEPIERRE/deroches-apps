@@ -387,7 +387,9 @@ both halves of 2026. For driving in 2025 the rate was 70 cents a mile. The IRS h
 checked (the 2026 rate was announced on December 29, 2025): look for it on the IRS's Standard mileage rates page.
 
 The IRS also sets separate rates for medical, charitable and, for certain moves such as active-duty military ones,
-moving miles. Those are different deductions with their own rules, listed on the same IRS page.
+moving miles. Those are different deductions with their own rules, listed on the same IRS page. Our page on
+[this year's IRS mileage rates](/en/guides/irs-mileage-rates/) puts them all in one table, with the date that decides
+which rate applies.
 
 If you use the standard rate, Roulekm (coming soon to iPhone and Android) applies the IRS business rate to each trip by
 its date, 72.5 cents before July 1, 2026 and 76 cents from then on, and keeps the year's total. It doesn't work out
