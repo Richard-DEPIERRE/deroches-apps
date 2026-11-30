@@ -339,7 +339,8 @@ were paid or **the standard mileage rate times the business miles you accounted 
 **The rate for 2026 depends on the dates.** The IRS business rate is **72.5 cents a mile** (Notice 2026-10) for mileage
 paid to you before July 1, 2026, or for driving before that date, and **76 cents a mile** when both the driving and the
 payment are on or after July 1, 2026: Announcement 2026-11 raised the rate and set these dates. Those are the rates the IRS published, checked on
-November 21, 2026; the 2027 rate wasn't out yet.
+November 21, 2026; the 2027 rate wasn't out yet. All the IRS rates for 2026, the medical, moving and charity ones
+included, are in our guide to [the IRS standard mileage rates](/en/guides/irs-mileage-rates/).
 
 **Example, using the IRS's own method.** You drive 1,000 business miles in your own car between August and October 2026
 and record each trip. In November 2026 your employer's accountable plan pays you 80 cents a mile, $800. The IRS rate for

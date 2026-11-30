@@ -349,6 +349,8 @@ In the example: 1,700 × $0.725 = $1,232.50, plus 1,780 × $0.76 = $1,352.80, wh
 the standard rate. Business-related parking fees and tolls can be deducted in addition to the standard rate; parking
 at your place of work is commuting. For comparison, the 2025 rate was 70 cents a mile. These are the 2026 rates as
 the IRS published them, checked on November 11, 2026; for driving in 2027, check the IRS standard mileage rates page.
+Every 2026 IRS rate, with the medical, moving and charity rates, is in our table of the
+[IRS mileage rates for 2026](/en/guides/irs-mileage-rates/).
 
 Who can deduct these miles, the two methods and where they go on the return: see [the mileage tax deduction, who can claim it and how](/en/guides/mileage-tax-deduction/).
 

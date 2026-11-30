@@ -319,7 +319,8 @@ goes on your form.
 **The IRS business rate for 2026** depends on the date: **72.5 cents a mile** for trips before July 1, 2026 (Notice
 2026-10), and **76 cents a mile** for trips on or after July 1, 2026 reimbursed on or after that date (Announcement
 2026-11). A form that covers trips on both sides of July 1 therefore has two IRS rates. These are the rates the IRS
-published, checked on November 24, 2026; the 2027 rate wasn't out yet.
+published, checked on November 24, 2026; the 2027 rate wasn't out yet. The
+[current IRS mileage rate](/en/guides/irs-mileage-rates/), and which date decides it, is on our rates page.
 
 **Example, a month on one form** (fictional figures, to show the method). An employee with a regular office drives
 their own car for these trips in October 2026:
