@@ -206,13 +206,13 @@ citations:
     sources: [5, 6]
     recheck: 2027-03-01
     checked: 2026-12-01 by content-editor
-  - claim: 'A flat car allowance is a fixed periodic amount, not worked out per mile; a FAVR plan combines a periodic fixed amount for the car''s fixed costs with a cents-per-mile amount for running costs, under conditions in Rev. Proc. 2019-46.'
+  - claim: 'A flat car allowance is a fixed amount paid periodically (such as each month), not worked out per mile; a FAVR plan combines a periodic fixed amount for the car''s fixed costs with a cents-per-mile amount for running costs, under conditions in Rev. Proc. 2019-46.'
     topic: tax
     period: no figure
     sources: [5]
     recheck: 2027-03-01
     checked: 2026-12-01 by content-editor
-  - claim: 'Federal tax rules leave reimbursement to the employer (Pub 463 describes employees paid on the understanding they pay their own expenses, with no reimbursement arrangement). Federal wage law: wages must be paid free and clear; a required cost the employee bears breaks the law in a workweek where it cuts into the minimum or overtime wages; the DOL Wage and Hour Division''s handbook says car costs may have to be worked out to check minimum wage compliance when employees use their cars on the employer''s business (delivery drivers as its example) and that it may use the IRS standard business mileage rate to evaluate that.'
+  - claim: 'Federal tax rules leave reimbursement to the employer (Pub 463 describes employees paid on the understanding they pay their own expenses, with no reimbursement arrangement). Federal wage law: wages must be paid free and clear; the regulation''s example is tools of the trade the employer requires the employee to provide, a violation in any workweek where their cost cuts into the minimum or overtime wages; the DOL Wage and Hour Division''s handbook says car costs may have to be worked out to check minimum wage compliance when employees use their cars on the employer''s business (delivery drivers as its example) and that it may use the IRS standard business mileage rate to evaluate that.'
     topic: law
     period: no figure (rules as of 2026-12-01)
     sources: [6, 10, 9]
@@ -269,8 +269,8 @@ case, is set out in our guide to [IRS mileage log requirements](/en/guides/irs-m
 
 ### Trips that start from home: the commute offset
 
-When you have a regular workplace and drive from home straight to a **temporary** work location (a job there that's
-realistically expected to last, and does last, one year or less), the IRS counts the whole round trip as business,
+When you have a regular workplace and drive from home straight to a **temporary** work location (generally, one where
+the work is realistically expected to last, and does last, one year or less), the IRS counts the whole round trip as business,
 whatever the distance (Rev. Rul. 99-7, and Publication 463).
 
 That line decides what the IRS treats as business miles. It doesn't decide what your employer pays. **An employer's
@@ -312,7 +312,8 @@ of [IRS mileage rates for 2026](/en/guides/irs-mileage-rates/).
 account for isn't taxed as wages; above it, the extra is. How that works is in our guide on
 [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/).
 
-**Other methods.** A flat car allowance is a fixed amount each month, not worked out per mile. A fixed and variable
+**Other methods.** A flat car allowance is a fixed amount paid periodically, such as each month, not worked out per
+mile. A fixed and variable
 rate (FAVR) plan combines a periodic amount for the car's fixed costs with a cents-per-mile amount for running costs,
 under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile method.
 
@@ -321,8 +322,8 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
 - **Federal tax rules leave it to the employer.** Publication 463 describes employees paid a salary or commission on
   the understanding that they pay their own expenses, with no reimbursement arrangement.
 - **Federal wage law comes in at the minimum wage.** The Fair Labor Standards Act regulations say wages must be paid
-  "free and clear": when the employer requires the employee to provide something for the job, there's a violation in
-  any workweek where its cost cuts into the minimum or overtime wages the law requires (29 CFR 531.35). The
+  "free and clear". Their example is tools of the trade the employer requires the employee to provide: there's a
+  violation in any workweek where their cost cuts into the minimum or overtime wages the law requires (29 CFR 531.35). The
   Department of Labor's Wage and Hour Division says in its handbook that car costs may have to be worked out to check
   minimum wage compliance when employees use their cars on the employer's business, giving delivery drivers as an
   example, and that it may use the IRS standard rate for that.
@@ -381,8 +382,8 @@ nothing to your employer.
   policy sets what you're paid.
 
 Putting the trips on paper for your employer, line by line, is covered in our guide to the
-[mileage reimbursement form](/en/guides/mileage-reimbursement-form/). Self-employed? You aren't reimbursed: see the
-[mileage tax deduction](/en/guides/mileage-tax-deduction/) instead.
+[mileage reimbursement form](/en/guides/mileage-reimbursement-form/). Self-employed and deducting your own miles? See
+the [mileage tax deduction](/en/guides/mileage-tax-deduction/) instead.
 
 ## What to check for your own case
 
