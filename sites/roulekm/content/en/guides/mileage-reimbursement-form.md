@@ -335,7 +335,9 @@ their own car for these trips in October 2026:
 
 Reimbursed in November, at the IRS rate for those dates, 140 × $0.76 = **$106.40**. If the employer's rate is 65 cents a mile, the same month
 comes to 140 × $0.65 = **$91.00**. Under the IRS's 60-day safe harbor, counted from each trip, handing this form in by
-November 30, 2026 keeps every trip on it within the period, October 1 being the first.
+November 30, 2026 keeps every trip on it within the period, October 1 being the first. Trips from home, a commute
+taken off by your employer's policy, or a form that spans July 1 are worked through in our guide to
+[how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
 
 **Paid more than the IRS rate, or a flat car allowance instead?** That changes how the money is taxed, not what goes on
 the form: the part above the IRS rate is taxable pay, and so is an allowance you don't have to account for. Our guide

@@ -329,7 +329,9 @@ by keeping records and returning money of your own accord.
 When your employer pays a rate per mile, the IRS treats the amount as accounted for when it isn't more than the federal
 rate, which for a car is the IRS standard mileage rate; you still have to show your employer the miles, the
 dates and the business purpose. Under Rev. Proc. 2019-46, the amount treated as accounted for is the lower of what you
-were paid or **the standard mileage rate times the business miles you accounted for**.
+were paid or **the standard mileage rate times the business miles you accounted for**. Which miles count and how the
+reimbursement itself adds up are in our guide to
+[how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
 
 - **At or below the IRS rate**, the reimbursement stays off box 1 of your W-2.
 - **Above the IRS rate**, the employer reports the part up to the rate in **box 12 with code L**, where it isn't taxed,
