@@ -313,7 +313,9 @@ have an IRS rate yet.
   our guide to the [mileage tax deduction](/en/guides/mileage-tax-deduction/).
 - **Employers** can reimburse at the IRS rate. Under an accountable plan, an allowance up to the rate times the
   business miles you account for stays out of your taxable wages; above the rate, the extra is taxable. The plan rules
-  are in our guide on [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/).
+  are in our guide on [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/), and
+  the calculation itself, trip by trip, in our guide to
+  [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
 - **Most employees can't deduct unreimbursed mileage** on their federal return. Publication 463 says the deduction is
   suspended for tax years beginning after 2017, and Notice 2026-10 says a law of July 4, 2025 made that permanent, so
   it applies to 2026 too. The IRS names exceptions, such as Armed Forces reservists, qualified performing artists,
