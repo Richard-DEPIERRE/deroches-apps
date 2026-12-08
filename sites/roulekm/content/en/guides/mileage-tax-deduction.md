@@ -422,7 +422,8 @@ you file.
 
 Topic no. 510 says the law requires you to back your expenses with adequate records or sufficient evidence, and Part IV
 asks whether your evidence is written. What each entry needs, what counts as business miles (commuting doesn't) and how long to keep it are in our guide to
-[IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/). Driving for work in the UK? HMRC has its own
+[IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/). Where the commute ends and business driving
+starts, case by case, is in our guide to [commuting vs business miles](/en/guides/commuting-vs-business-miles/). Driving for work in the UK? HMRC has its own
 rules: see our guide to the [self-employed mileage claim, the UK rule](/en/guides/self-employed-mileage-claim/).
 
 ## What to check with the IRS or a tax professional

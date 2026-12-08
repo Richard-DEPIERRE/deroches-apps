@@ -298,7 +298,9 @@ The publication's special cases:
 A work location is generally **temporary** if the work there is realistically expected to last (and does in fact
 last) **one year or less**. In the log, a commute you don't count as business still counts in the car's total miles
 for the year. How these business miles turn into an employer's payment, rate and commute offset included, is in our
-guide to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
+guide to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/). Each of these cases worked
+through with made-up trips (a client on the way in, a site that runs past a year, a second job, a home office) is in our
+guide to [commuting vs business miles](/en/guides/commuting-vs-business-miles/).
 
 ## How long to keep the log
 

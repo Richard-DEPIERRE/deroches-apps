@@ -304,7 +304,8 @@ A few rules for filling in the lines:
   of them doesn't break it.
 - **Commuting doesn't go on the form**: driving between home and your main or regular workplace is personal, not
   business. Our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/) sets out what counts
-  as business miles.
+  as business miles, and our guide to [commuting vs business miles](/en/guides/commuting-vs-business-miles/) works
+  through trips from home, a client on the way in and a second job.
 - **Copy the form from your log.** Publication 463 says an expense statement you give your employer can count as a
   timely record when it's copied from your log, and a log kept up each week is timely. It adds that a record made at
   the time carries more weight than a statement prepared later.
