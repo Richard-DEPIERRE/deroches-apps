@@ -3,8 +3,8 @@ title: 'How to calculate mileage reimbursement, with a 2026 example'
 description: 'Mileage reimbursement is business miles times your employer''s rate. Which miles count, the 2026 IRS rates (72.5 then 76 cents) and a worked example.'
 translation: calculate-mileage-reimbursement
 type: guide
-published: 2026-12-02
-updated: 2026-12-02
+published: 2026-12-08
+updated: 2026-12-08
 factCheck: DAPP-527
 download: "Roulekm logs each business trip with its date, places, purpose and miles, and applies the 2026 IRS rate by trip date."
 related: [irs-mileage-rates, irs-mileage-log-requirements, is-mileage-reimbursement-taxable]
@@ -265,7 +265,8 @@ Under the IRS rules (Publication 463, chapter 4), business driving includes:
 
 **Commuting is not business.** Driving between home and your regular workplace is personal, the IRS says, however far
 you live and even if you work during the drive. Those miles don't go into the reimbursement. The IRS line, case by
-case, is set out in our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/).
+case, is set out in our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/), and worked
+through with examples in our guide to [commuting vs business miles](/en/guides/commuting-vs-business-miles/).
 
 ### Trips that start from home: the commute offset
 
