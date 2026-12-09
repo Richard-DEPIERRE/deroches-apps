@@ -313,7 +313,9 @@ An employer uses them to:
 - **reimburse business travel** in a company car, or
 - work out what an employee **repays for fuel used for private travel**.
 
-For fully electric company cars, the rates are:
+Petrol, diesel and LPG company cars, hybrids included, use the advisory fuel rates by engine size, set out in our guide
+to [HMRC advisory fuel rates for company cars](/en/guides/advisory-fuel-rates/). For fully electric company cars, the
+rates are:
 
 | Charging location | From 1 December 2026 | 1 September to 30 November 2026 |
 | ----------------- | -------------------: | ------------------------------: |
