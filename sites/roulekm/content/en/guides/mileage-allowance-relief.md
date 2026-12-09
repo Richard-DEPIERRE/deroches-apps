@@ -481,7 +481,8 @@ depend on your own situation:
 - **The tax you paid and your rate.** The "Check your Income Tax" service on gov.uk shows your tax code and the tax
   you've paid in the current tax year.
 - **Other vehicles and other work.** This relief is for employees using their own vehicle. Company cars and vans, and
-  driving for your own business if you're self-employed, follow other rules, which gov.uk explains separately.
+  driving for your own business if you're self-employed, follow other rules, which gov.uk explains separately. For
+  fuel in a company car, see our guide to [HMRC advisory fuel rates](/en/guides/advisory-fuel-rates/).
 
 *This guide is general information as of the date shown. It isn't tax advice for your situation and doesn't replace
 HMRC's guidance or a tax adviser.*

@@ -358,7 +358,8 @@ relief to claim.
 The approved mileage rates don't apply to a company vehicle. For business journeys in a **company car**, HMRC publishes
 **advisory fuel rates** by engine size and fuel, which it reviews four times a year, on 1 March, 1 June, 1 September and
 1 December. Paid at or below them, gov.uk says there is no taxable profit and no Class 1A National Insurance to pay.
-The current figures are on gov.uk's "Advisory fuel rates" page.
+The current figures from gov.uk's "Advisory fuel rates" page, with the private fuel rules, are in our guide to
+[HMRC advisory fuel rates for company cars](/en/guides/advisory-fuel-rates/).
 
 - A **company electric car** uses HMRC's advisory electric rate, for home and for public charging: the guide to
   [the electric car mileage rate](/en/guides/electric-car-mileage-rate/) explains it.

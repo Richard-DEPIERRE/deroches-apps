@@ -483,7 +483,8 @@ mileage allowance can reclaim VAT on the **fuel part** of the allowance, for fue
 
 Whether you must hand in receipts is your employer's rule. For your own tax, it changes nothing: gov.uk says the approved
 mileage rate covers the cost of owning and running your vehicle, fuel included, and HMRC's advisory fuel rates are for
-company cars, not your own.
+company cars, not your own: they are set out in our guide to
+[advisory fuel rates for company cars](/en/guides/advisory-fuel-rates/).
 
 ## If your employer pays less, or nothing
 
