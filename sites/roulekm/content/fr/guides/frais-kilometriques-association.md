@@ -380,7 +380,9 @@ Si vous êtes **salarié** et que votre employeur vous verse des indemnités kil
 notre guide sur [l’indemnité kilométrique de l’employeur](/guides/indemnite-kilometrique-employeur/). Et si vous
 déduisez vos **frais réels** de vos salaires, le barème sert à un autre calcul, expliqué dans notre [tableau des frais
 kilométriques](/guides/tableau-frais-kilometriques/). Ce guide-ci porte seulement sur les trajets faits comme
-bénévole.
+bénévole. Si l’on vous propose un « défraiement » sans dire sur quelle règle il repose, notre guide sur [le
+défraiement kilométrique](/guides/defraiement-kilometrique/) explique ce que le mot recouvre pour un bénévole, un
+salarié ou un dirigeant.
 
 ## Ce qu’il faut vérifier pour votre situation
 

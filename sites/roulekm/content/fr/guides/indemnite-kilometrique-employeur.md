@@ -242,6 +242,9 @@ des cotisations de sécurité sociale, en vigueur depuis le 7 septembre 2025. Il
 l’utilisation effective de l’allocation conformément à son objet. Pour savoir comment votre employeur traite un
 montant supérieur au barème, voyez avec son service de paie.
 
+Cette indemnité est aussi appelée « défraiement kilométrique » : notre guide sur [le défraiement
+kilométrique](/guides/defraiement-kilometrique/) compare le cas du salarié à ceux du bénévole et du dirigeant.
+
 Le barème publié par l’administration fiscale se lit selon la **puissance administrative** du véhicule, indiquée sur
 la carte grise, et la **distance parcourue à titre professionnel** dans l’année. Il existe un barème pour les voitures
 et un barème à part pour les deux-roues. Pour une voiture **100 % électrique**, l’administration fiscale publie un
