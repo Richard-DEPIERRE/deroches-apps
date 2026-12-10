@@ -459,7 +459,9 @@ l’importance des déplacements » reçoit un remboursement **forfaitaire**, do
 Pour un gérant majoritaire, le BOFiP ajoute que s’il opte pour la déduction de ses frais réels sur sa déclaration de
 revenus, il réintègre la totalité des allocations et remboursements de frais qu’il a reçus.
 
-Les cotisations sociales sur ces indemnités relèvent de l’Urssaf : ce guide n’en traite pas.
+Les cotisations sociales sur ces indemnités relèvent de l’Urssaf : ce guide n’en traite pas. Notre guide sur [le
+défraiement kilométrique](/guides/defraiement-kilometrique/) compare le cas du dirigeant à ceux du salarié et du
+bénévole.
 
 ## Ce que l’entreprise garde
 

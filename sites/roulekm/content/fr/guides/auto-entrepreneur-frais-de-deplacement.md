@@ -308,7 +308,9 @@ de votre chiffre d’affaires** :
   « des remboursements de frais reçus de la clientèle ».
 
 Vous le déclarez donc avec le reste de votre chiffre d’affaires, chaque mois ou chaque trimestre à l’Urssaf et une fois
-par an sur votre déclaration de revenus, et l’abattement s’y applique comme au reste.
+par an sur votre déclaration de revenus, et l’abattement s’y applique comme au reste. Votre client parle peut-être de
+« défraiement kilométrique » : pour vous, c’est du chiffre d’affaires, pas le défraiement d’un salarié, comme le
+montre notre guide sur [le défraiement kilométrique](/guides/defraiement-kilometrique/).
 
 **Un exemple fictif**, pour montrer le principe. Une micro-entrepreneuse se rend quatre fois chez un client, à 35 km
 aller-retour chaque fois : 140 km. Ils ont convenu de 0,50 € le kilomètre. Sa facture porte, à côté de la prestation,
