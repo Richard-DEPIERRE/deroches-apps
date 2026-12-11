@@ -407,7 +407,9 @@ Si votre employeur vous verse des indemnités kilométriques ou vous rembourse d
 traitement : avec la déduction de 10 %, les indemnités couvrant des déplacements nécessités par votre emploi ne se
 déclarent pas ; aux frais réels, elles s’ajoutent à vos salaires et vos frais se déduisent en entier, comme dans le cas 2
 de l’exemple. Notre guide sur [l’indemnité kilométrique versée par l’employeur](/guides/indemnite-kilometrique-employeur/)
-explique la limite du barème et ce que vous lui remettez.
+explique la limite du barème et ce que vous lui remettez. Pour les autres frais d’un déplacement (péage, parking,
+train, repas, hôtel), notre guide sur [les frais de déplacement professionnel](/guides/frais-de-deplacement-professionnel/) explique comment ils se
+remboursent et se déclarent.
 
 ## Les justificatifs à garder
 

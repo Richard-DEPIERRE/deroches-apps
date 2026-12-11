@@ -386,7 +386,8 @@ carburant et l’assurance. Les **péages** et le **parking** n’y sont pas : c
 ajouter au montant du barème les péages d’autoroute et le parking sur le lieu professionnel, et pour un salarié, le
 BOSS range le stationnement parmi les frais professionnels supplémentaires, même quand l’employeur verse déjà des
 indemnités kilométriques. Demandez à celui qui vous défraie s’il
-rembourse les péages et le parking à part, et sur quelles pièces.
+rembourse les péages et le parking à part, et sur quelles pièces. Notre guide sur [les frais de déplacement
+professionnel](/guides/frais-de-deplacement-professionnel/) reprend ces frais un par un, avec le train, les repas et l’hôtel.
 
 Les **trajets entre domicile et travail** suivent d’autres règles : pour le salarié qui garde la déduction de 10 %, le
 BOFiP précise que leur remboursement reste soumis à l’impôt, et aux frais réels s’applique en principe la limite de

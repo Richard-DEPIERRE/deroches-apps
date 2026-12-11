@@ -266,6 +266,9 @@ au Smic.
 Ce guide ne dit pas si une somme vous est due ni laquelle : cela dépend de votre contrat et de votre situation (voir la
 dernière partie).
 
+Les autres frais d’un déplacement, comme le péage, les repas ou l’hôtel, suivent leurs propres règles : voyez notre guide
+sur [les frais de déplacement professionnel](/guides/frais-de-deplacement-professionnel/).
+
 Vous roulez comme bénévole pour une association, sans être salarié ? Voyez plutôt notre guide sur [les frais
 kilométriques en association](/guides/frais-kilometriques-association/).
 
