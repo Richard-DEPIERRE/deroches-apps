@@ -265,6 +265,9 @@ Quelques points écrits sur les pages officielles :
 - **Si vous vous déplacez souvent pour votre travail** (tournées, représentants…), le BOFiP cite aussi les régions
   visitées, des notes d’hôtel et des attestations de l’employeur sur les conditions des visites.
 
+Pour les autres frais d’un déplacement (billets de train, notes de restaurant, factures d’hôtel), notre guide sur [les
+frais de déplacement professionnel](/guides/frais-de-deplacement-professionnel/) dit quelles pièces garder.
+
 Si vous préférez tenir ce relevé sur votre téléphone, Roulekm (bientôt sur iPhone et Android) date chaque trajet avec
 son motif et sa distance, tient le total de l’année pour chaque véhicule et, dans sa version Pro, exporte le relevé en
 PDF à conserver avec vos autres pièces.
