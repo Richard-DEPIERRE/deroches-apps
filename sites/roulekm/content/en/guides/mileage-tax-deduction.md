@@ -1,10 +1,10 @@
 ---
-title: 'Mileage tax deduction: who can claim mileage on taxes'
-description: 'Who can deduct business miles on a 2026 federal return, the standard mileage rate or actual expenses, the IRS conditions, and where it goes on Schedule C.'
+title: 'Mileage tax deduction: who can claim and how to calculate it'
+description: 'How to calculate mileage for taxes on a 2026 return: business miles times each half-year IRS rate, plus parking and tolls, with a worked Schedule C example.'
 translation: mileage-tax-deduction
 type: guide
 published: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-16
 factCheck: DAPP-394
 download: "Roulekm applies the IRS business rate to each trip by its date and keeps the year's total."
 related: [irs-mileage-log-requirements, self-employed-mileage-claim]
@@ -95,7 +95,7 @@ sources:
     publisher: Internal Revenue Service (irs.gov)
     url: https://www.irs.gov/tax-professionals/standard-mileage-rates
     source_date: page last reviewed or updated 2026-07-28
-    read: 2026-11-19
+    read: 2026-12-16
     supports: >-
       "If you use your car for business, charity, medical or moving purposes, you may be able to take a deduction based
       on the mileage used for that purpose." "2026 mileage rates (July 1 – Dec. 31) ... Self-employed and business: 76
@@ -202,7 +202,40 @@ sources:
       "Gig work is certain activity you do to earn income, often through an app or website (digital platform), like:
       Drive a car for booked rides or deliveries". "Gig workers: Find forms, keep records, deduct expenses, file and pay
       taxes for your gig work."
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 13). Every page
+  - title: 'Instructions for Schedule C (Form 1040) (2026)'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/instructions/i1040sc
+    source_date: 2026 instructions; page last reviewed or updated 2026-12-03
+    read: 2026-12-16
+    supports: >-
+      What's New: "The business standard mileage rate from January 1, 2026, to June 30, 2026, is 72.5 cents per mile.
+      The business standard mileage rate from July 1, 2026, to December 31, 2026, is 76 cents per mile." "New Line 16b,
+      Vehicle loan interest." Line 9: "Report the business-use portion of vehicle loan interest on line 16b, regardless
+      of whether you use the business standard mileage rate or the actual costs of operating your vehicle." "You must
+      use actual expenses if you used five or more vehicles simultaneously in your business". "You can take the
+      standard mileage rate for 2026 only if you: Owned the vehicle and used the standard mileage rate for the first
+      year you placed the vehicle in service, or Leased the vehicle and are using the standard mileage rate for the
+      entire lease period." "If you take the standard mileage rate: Multiply your business miles driven from January 1,
+      2026, to June 30, 2026, by 72.5 cents per mile; Multiply your business miles driven from July 1, 2026, to
+      December 31, 2026, by 76 cents per mile; and Add to this amount your parking fees and tolls and enter the total on
+      line 9. Report the business-use portion of these expenses as follows: vehicle loan interest on line 16b and
+      personal property taxes on your vehicle on line 23. Do not deduct depreciation, rent or lease payments, or your
+      actual expenses." Actual expenses: line 9 for "gasoline, oil, repairs, insurance, license plates, etc."; "depreciation
+      on line 13, vehicle loan interest on line 16b, rent or lease payments on line 20a, and personal property taxes on
+      your vehicle on line 23." Part IV "if (a) you are claiming the standard mileage rate, you lease your vehicle, or
+      your vehicle is fully depreciated, and (b) you are not required to file Form 4562 for any other reason. If you used
+      more than one vehicle during the year, attach a statement with the information requested in Schedule C, Part IV,
+      for each additional vehicle." Form 4562, Part V "if you are claiming depreciation on your vehicle or you are
+      required to file Form 4562 for any other reason". Line 44b: "In most cases, commuting is travel between your home
+      and a work location."
+  - title: 'News releases for current month'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/news-releases-for-current-month
+    source_date: latest release IR-2026-151, Dec. 11, 2026
+    read: 2026-12-16
+    supports: >-
+      Releases IR-2026-131 (Nov. 4) to IR-2026-151 (Dec. 11, 2026); none announces standard mileage rates for 2027.
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 15). Every page
 # was read with curl on 2026-11-19 (irs.gov and govinfo.gov answered 200); the 2026 Schedule C PDF was read with
 # pdftotext. Independence: 1 (Pub 463), 2 (Topic 510) and 11 (Pub 334) are IRS guidance pages written separately; the
 # legal and primary texts behind them are 3 (Notice 2026-10), 4 (Announcement 2026-11), 7 (the public law) and 12 (Rev.
@@ -212,7 +245,49 @@ sources:
 # employer-provided vehicle rule and the accountable-plan W-2 rule (Pub 463 only); Schedule F line 10 (Pub 463 only);
 # statutory employees on Schedule C (Schedule C instructions only); the rates apply to electric and hybrid cars (IR-2025-128
 # only).
+# DAPP-646 (2026-12-16), an update, not a new guide: the title, H1, description and first paragraph now answer "how to
+# calculate mileage for taxes"; a worked whole-year example for a 2026 return (line 9 and Part IV, line 44) is new;
+# "Where it goes" now follows the 2026 Schedule C instructions (14), published since DAPP-394, which add line 16b for
+# vehicle loan interest and line 23 for personal property taxes; one "What to check" line on several cars and a
+# first year at actual expenses. Read with curl on 2026-12-16 (irs.gov answered 200): 14 and 15 new; 5 re-read (still
+# no 2027 row, July row 76 cents, page date 2026-07-28); 3 and 4 re-read (quotes above unchanged); 10 re-read
+# ("Created 5/15/26"; Part IV lines 43 to 47 and line 16b "Vehicle loan" as quoted); 1 re-read for the parts the new
+# wording relies on (still the 2025 edition, updated 2026-04-30: parking at your place of work is commuting; the
+# business share of car-loan interest on Schedule C, or Schedule 1-A for qualified passenger vehicle loan interest; the
+# first-year rule). The claims below marked "DAPP-646" carry that issue's check; the rest keep DAPP-394's.
+# Single-source claims added: line 16b is new for 2026 (14, with the 2026 form 10 showing the line); the example's
+# arithmetic follows 14 alone (3 and 4 give the rates).
 citations:
+  - claim: 'How to calculate mileage for taxes on a 2026 return at the standard rate: business miles driven January 1 to June 30, 2026 times 72.5 cents, business miles driven July 1 to December 31, 2026 times 76 cents, plus business parking fees and tolls; for the self-employed the total goes on Schedule C (Form 1040), line 9; commuting miles are not business miles, and parking at your place of work is a commuting expense; with the standard rate, actual costs (gas, repairs, insurance, depreciation) are not added.'
+    topic: tax
+    period: tax year 2026 (two rate periods); 2026 Schedule C instructions
+    sources: [14, 3, 4, 1, 2]
+    recheck: 2027-12-01 (2027 instructions) or any IRS correction to the 2026 instructions
+    checked: 2026-12-16 by content-editor (DAPP-646)
+  - claim: 'Worked example (fictional): 2,640 business miles before July 1, 2026 x $0.725 = $1,914.00; 3,480 business miles from July 1 x $0.76 = $2,644.80; plus $96 business parking and $54 business tolls = $4,708.80 on line 9; 2,300 commuting miles and $540 of parking at their own office left out; Part IV line 44 of the miles driven in 2026: 44a business 6,120, 44b commuting 2,300, 44c other 9,980, adding up to the 18,400 miles driven in 2026.'
+    topic: tax
+    period: tax year 2026
+    sources: [14, 10, 3, 4, 1]
+    recheck: with the claim above
+    checked: 2026-12-16 by content-editor (DAPP-646; arithmetic re-done with exact decimals)
+  - claim: 'Schedule C Part IV, line 44 asks, of the total miles driven in 2026, the business (44a), commuting (44b) and other (44c) miles; lines 43, 45, 46, 47a and 47b ask when the vehicle was placed in service for business, whether it was available for personal use off duty, whether another vehicle was available for personal use, whether there is evidence and whether it is written.'
+    topic: tax
+    period: Schedule C (Form 1040) 2026 form
+    sources: [10, 14]
+    recheck: 2027-12-01 (2027 form)
+    checked: 2026-12-16 by content-editor (DAPP-646)
+  - claim: 'At either method, the 2026 instructions put the business share of vehicle loan interest on line 16b (new for 2026) and of personal property taxes on the vehicle on line 23; Publication 463 says car-loan interest may instead be deducted as qualified passenger vehicle loan interest on Schedule 1-A, not the same amount twice.'
+    topic: tax
+    period: 2026 Schedule C instructions and form; Pub 463 (2025)
+    sources: [14, 10, 1]
+    recheck: 2027-03-01 (Pub 463, 2026 edition)
+    checked: 2026-12-16 by content-editor (DAPP-646)
+  - claim: 'More than one vehicle: Part IV covers one, and each additional vehicle needs an attached statement with the same information; five or more vehicles used at the same time require actual expenses; an owned car can use the standard rate only if it was used for the first year the car was placed in service for the business.'
+    topic: tax
+    period: 2026 Schedule C instructions; Pub 463 (2025)
+    sources: [14, 1, 2]
+    recheck: 2027-03-01
+    checked: 2026-12-16 by content-editor (DAPP-646)
   - claim: 'Self-employed people can deduct the business use of a car on Schedule C (Form 1040), a farmer on Schedule F, without Form 2106; Schedule C is for a business operated as a sole proprietor, and also reports certain amounts shown on a Form 1099 (1099-NEC, 1099-MISC, 1099-K); the IRS counts driving for booked rides or deliveries through an app as gig work.'
     topic: tax
     period: no figure (Pub 463 and Schedule C instructions, 2025 editions; Topic 510 as of 2026-11-09)
@@ -255,12 +330,12 @@ citations:
     sources: [1, 2, 12, 11, 6]
     recheck: 2027-03-01
     checked: 2026-11-19 by content-editor
-  - claim: '2026 business standard mileage rate: 72.5 cents per mile for miles driven from Jan. 1 to June 30, 2026 (Notice 2026-10) and 76 cents per mile from July 1, 2026 (Announcement 2026-11); 2025: 70 cents; no 2027 rate published on 2026-11-19; the 2026 rate was announced on Dec. 29, 2025.'
+  - claim: '2026 business standard mileage rate: 72.5 cents per mile for miles driven from Jan. 1 to June 30, 2026 (Notice 2026-10) and 76 cents per mile from July 1, 2026 (Announcement 2026-11); 2025: 70 cents; no 2027 rate published on 2026-12-16 (no 2027 row on the Standard mileage rates page; no IRS news release on it up to IR-2026-151 of Dec. 11, 2026); the 2026 rate was announced on Dec. 29, 2025.'
     topic: tax
     period: tax year 2026 (two halves); 2025
-    sources: [3, 4, 5, 6, 2]
-    recheck: 2026-11-20 on publish day, then 2026-12-15 (the 2027 rate notice)
-    checked: 2026-11-19 by content-editor
+    sources: [3, 4, 5, 14, 15, 6, 2]
+    recheck: on the day the update goes live, then 2026-12-31 (the 2027 rate notice)
+    checked: 2026-12-16 by content-editor (DAPP-646; first checked 2026-11-19 for DAPP-394)
   - claim: 'Separate IRS rates exist for medical, charitable and (for certain moves, such as active-duty military) moving miles; they are different deductions.'
     topic: tax
     period: no figure stated in the guide
@@ -269,31 +344,81 @@ citations:
     checked: 2026-11-19 by content-editor
   - claim: 'Schedule C: car and truck expenses on line 9 (standard rate: miles times rate plus parking fees and tolls; actual: business part of gas, oil, repairs, insurance, license plates); depreciation on line 13; rent or lease payments on line 20a; Part IV (lines 43-47) if claiming the standard rate, leasing or a fully depreciated vehicle and not required to file Form 4562, with a statement for each additional vehicle; Form 4562 Part V if claiming depreciation or required to file Form 4562; Schedule F line 10 with Form 4562 Part V; the listed employees use Form 2106.'
     topic: tax
-    period: Schedule C (Form 1040) 2026 form; 2025 instructions (the latest on 2026-11-19)
-    sources: [10, 9, 1]
-    recheck: 2027-01-31 (2026 Schedule C instructions)
-    checked: 2026-11-19 by content-editor
+    period: Schedule C (Form 1040) 2026 form and 2026 instructions (page updated 2026-12-03)
+    sources: [10, 14, 9, 1]
+    recheck: 2027-12-01 (2027 form and instructions)
+    checked: 2026-12-16 by content-editor (DAPP-646, now on the 2026 instructions; first checked 2026-11-19 on the 2025 ones)
   - claim: 'The law requires substantiating the expenses by adequate records or sufficient evidence; Part IV asks whether you have evidence and whether it is written.'
     topic: tax
     period: no figure
     sources: [2, 10]
     recheck: 2027-03-01
     checked: 2026-11-19 by content-editor
-  - claim: 'Roulekm applies the IRS business standard rate to each trip by its date (72.5 cents before July 1, 2026, 76 cents from then on) and keeps the year''s total; it does not work out actual expenses.'
+  - claim: 'Roulekm applies the IRS business standard rate to each trip by its date (72.5 cents before July 1, 2026, 76 cents from then on) and keeps the year''s total; it does not record parking or tolls, work out actual expenses, or use the medical or charity rates.'
     topic: other
     period: tax year 2026
-    sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart and rates.dart (US claim grouped by rate per trip date) at main 6eb6dd0']
+    sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates 2026: 725 from 2026-01-01, 760 from 2026-07-01) and rates.dart (RateSystem.us: trips grouped by the rate in force on their date, one line for the year) at main a7bad70; no parking or toll field anywhere in apps/roulekm/lib']
     recheck: the 2027 rate line
-    checked: 2026-11-19 by content-editor
+    checked: 2026-12-16 by content-editor (DAPP-646; first checked 2026-11-19 at main 6eb6dd0)
 ---
 
+**How to calculate mileage for taxes on a 2026 return**, at the IRS standard mileage rate: multiply your business
+miles driven from January 1 to June 30, 2026 by **72.5 cents**, multiply those driven from July 1 to December 31, 2026
+by **76 cents**, and add your business parking fees and tolls. Commuting miles don't count. If you're self-employed,
+the total goes on **line 9 of Schedule C (Form 1040)**: that is the method in the IRS's 2026 Schedule C instructions.
+The other method is your actual car expenses. A worked example for a whole year, with the miles Part IV of the form
+asks for, is just below.
+
 This is the **US federal (IRS) rule**, for tax year 2026. **If you're self-employed**, you can deduct the business use
-of your car on **Schedule C (Form 1040)**. That includes sole proprietors, independent contractors and gig drivers who
-report their 1099 income there. You figure the deduction with either the **standard mileage rate** (72.5 cents a mile
-for business miles driven from January 1 to June 30, 2026, and 76 cents from July 1) or your **actual car expenses**,
-under conditions the IRS sets. **If you're an employee paid on a W-2, you generally can't deduct unreimbursed
-mileage.** That rule has applied since 2018, and a federal law of July 4, 2025 made it permanent. The IRS names a few
-exceptions, listed below.
+of your car on Schedule C, under conditions the IRS sets. That includes sole proprietors, independent contractors and
+gig drivers who report their 1099 income there. **If you're an employee paid on a W-2, you generally can't deduct
+unreimbursed mileage.** That rule has applied since 2018, and a federal law of July 4, 2025 made it permanent. The IRS
+names a few exceptions, listed below.
+
+## Worked example: a year of mileage on a 2026 return
+
+A fictional example, to show the IRS method. A self-employed bookkeeper rents an office across town. They have used
+their own car for the business since 2023, at the standard mileage rate, and drive from the office to clients'
+businesses and back. Their log and the car's odometer for 2026 show:
+
+| Driving in 2026 | Miles |
+| --------------- | ----: |
+| Business, January 1 – June 30 (office to clients and back) | 2,640 |
+| Business, July 1 – December 31 | 3,480 |
+| Commuting, home to the office and back | 2,300 |
+| Other (personal driving) | 9,980 |
+| **All the miles the car was driven in 2026** | **18,400** |
+
+**Line 9, Car and truck expenses:**
+
+| What | Amount |
+| ---- | -----: |
+| 2,640 business miles × $0.725 (driven before July 1) | $1,914.00 |
+| 3,480 business miles × $0.76 (driven from July 1) | $2,644.80 |
+| Parking at clients' offices | $96.00 |
+| Tolls on business trips | $54.00 |
+| **Line 9** | **$4,708.80** |
+
+The 2,300 commuting miles get no rate, and neither does the $540 the bookkeeper paid that year to park at their own
+office: Publication 463 counts parking at your place of work as commuting. With the standard rate, gas, repairs,
+insurance and depreciation aren't added as well.
+
+**Part IV, line 44**, from the same log. It asks how many of the miles driven in 2026 were:
+
+- **44a Business: 6,120** (2,640 + 3,480: the whole year on one line, even though the rate changed);
+- **44b Commuting: 2,300**;
+- **44c Other: 9,980**.
+
+The three add up to the 18,400 miles the car was driven in the year. The other questions in Part IV (when the car was
+placed in service for the business, whether it was available for personal use, whether there's another car for
+personal use, and whether there's evidence for the deduction and whether it's written) depend on your own situation.
+This example shows the method only. It doesn't say whether the standard rate or actual expenses fits a given car.
+
+If you use the standard rate, Roulekm (coming soon to iPhone and Android) applies the IRS business rate to each trip by
+its date, 72.5 cents before July 1, 2026 and 76 cents from then on, and keeps the year's total. It doesn't record
+parking or tolls, work out actual expenses, or use the medical or charity rates.
+
+<!-- download -->
 
 ## Who can deduct business mileage on a federal return
 
@@ -381,31 +506,28 @@ can't use it.
 | Jan. 1 – June 30, 2026 | 72.5 cents a mile | Notice 2026-10 |
 | July 1 – Dec. 31, 2026 | 76 cents a mile | Announcement 2026-11 |
 
-These are the rates as the IRS published them, checked on November 19, 2026. The date of each trip decides its rate:
-our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/) works through an example with
-both halves of 2026. For driving in 2025 the rate was 70 cents a mile. The IRS hadn't published the 2027 rate when we
-checked (the 2026 rate was announced on December 29, 2025): look for it on the IRS's Standard mileage rates page.
+These are the rates as the IRS published them, checked on December 16, 2026. The date of each trip decides its rate, as
+in the example above. For driving in 2025 the rate was 70 cents a mile. The IRS hadn't published the 2027 rate when we
+checked on December 16, 2026 (none of its news releases up to December 11 announced it, and the 2026 rate was announced
+on December 29, 2025): look for it on the IRS's Standard mileage rates page.
 
 The IRS also sets separate rates for medical, charitable and, for certain moves such as active-duty military ones,
 moving miles. Those are different deductions with their own rules, listed on the same IRS page. Our page on
 [this year's IRS mileage rates](/en/guides/irs-mileage-rates/) puts them all in one table, with the date that decides
 which rate applies.
 
-If you use the standard rate, Roulekm (coming soon to iPhone and Android) applies the IRS business rate to each trip by
-its date, 72.5 cents before July 1, 2026 and 76 cents from then on, and keeps the year's total. It doesn't work out
-actual expenses.
-
-<!-- download -->
-
 ## Where it goes on your return
 
-For the self-employed, on **Schedule C (Form 1040)**. The line numbers below are those of the 2026 Schedule C form and of
-the 2025 instructions, the latest on irs.gov on November 19, 2026:
+For the self-employed, on **Schedule C (Form 1040)**. The line numbers below are those of the 2026 Schedule C form and its
+2026 instructions (updated on irs.gov on December 3, 2026):
 
-- **Line 9, Car and truck expenses.** At the standard rate, the instructions have you multiply your business miles by
-  the rate, add business parking fees and tolls, and enter the total on line 9. With actual expenses, the business part
-  of gas, oil, repairs, insurance, license plates and so on goes on line 9; depreciation goes on line 13, and rent or
-  lease payments on line 20a.
+- **Line 9, Car and truck expenses.** At the standard rate, the instructions have you multiply your business miles
+  driven to June 30, 2026 by 72.5 cents and those from July 1 by 76 cents, add your parking fees and tolls, and enter
+  the total on line 9. With actual expenses, the business part of gas, oil, repairs, insurance, license plates and so
+  on goes on line 9; depreciation goes on line 13, and rent or lease payments on line 20a.
+- **Lines 16b and 23.** With either method, the 2026 instructions put the business part of interest on a vehicle loan
+  on line 16b (a new line for 2026) and of personal property taxes on the vehicle on line 23. Publication 463 adds that
+  car-loan interest may instead qualify on Schedule 1-A, but the same amount can't be deducted twice.
 - **Part IV, Information on Your Vehicle (lines 43 to 47).** You complete it if you claim the standard rate, lease the
   vehicle, or it's fully depreciated, and you don't have to file Form 4562 for another reason. It asks when the vehicle
   was placed in service, its business, commuting and other miles for the year, whether it was available for personal
@@ -434,6 +556,9 @@ This guide explains the federal rules. A few points depend on your own situation
 - **If you're in one of the employee exceptions**, its definition and conditions, in the Form 2106 instructions.
 - **Which method your car can use**, given its history: the first year you used it for business, a lease, depreciation
   already claimed.
+- **More than one car, or a first year at actual expenses.** Part IV covers one vehicle, and each additional one needs
+  an attached statement with the same information; five or more used at the same time rule out the standard rate. A car
+  you own can use the standard rate only if you used it for the car's first year in the business.
 - **Your forms and lines** for the year you file, and anything beyond the federal return, which this guide doesn't cover.
 
 Publication 463, Topic no. 510 and the Schedule C instructions on irs.gov explain the rules. For your own return, ask a
