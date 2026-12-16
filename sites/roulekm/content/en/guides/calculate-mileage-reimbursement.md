@@ -384,7 +384,7 @@ nothing to your employer.
 
 Putting the trips on paper for your employer, line by line, is covered in our guide to the
 [mileage reimbursement form](/en/guides/mileage-reimbursement-form/). Self-employed and deducting your own miles? See
-the [mileage tax deduction](/en/guides/mileage-tax-deduction/) instead.
+[how to calculate mileage for taxes](/en/guides/mileage-tax-deduction/) on your return instead.
 
 ## What to check for your own case
 
