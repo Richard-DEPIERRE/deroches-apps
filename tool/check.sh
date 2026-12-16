@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Runs the checks every PR needs (ADR 0001, section 14): analyze the whole
 # workspace, then test every member that has tests. Uses the `flutter` on PATH
-# (the version in .fvmrc).
+# (the version in .fvmrc). Tests tagged `screenshots` are skipped: they rewrite
+# the committed store set, whose pixels depend on the machine, so the checks
+# would leave the tree dirty (DAPP-649). tool/screenshots.sh runs them.
 #
 #   tool/check.sh            pub get, analyze, then test (what you run before review)
 #   tool/check.sh analyze    pub get, analyze only (CI's lint job)
@@ -34,7 +36,7 @@ if [ "$step" != analyze ]; then
   for member in $members; do
     if [ -d "$member/test" ]; then
       echo "== flutter test $member"
-      (cd "$member" && flutter test --no-pub)
+      (cd "$member" && flutter test --no-pub --exclude-tags screenshots)
     fi
   done
 

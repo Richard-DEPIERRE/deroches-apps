@@ -8,11 +8,13 @@ Lead. The release order, rollout and pause rules are in the `apps-release` skill
 1. Reads `version: X.Y.Z+N` from `apps/<slug>/pubspec.yaml` and refuses unless both the version and the build number
    are above the last released ones in `apps/<slug>/release.json` (`{"version": "X.Y.Z", "build": N}`;
    `0.0.0` and `0` before the first release).
-2. Runs `tool/check.sh`.
+2. Runs `tool/check.sh`, which skips the tests tagged `screenshots` (they rewrite the committed store set, whose
+   pixels depend on the machine; `tool/screenshots.sh` runs them).
 3. Builds into `build/release/<slug>/<version>/`:
    - `<slug>.aab`: `flutter build appbundle --release`, unsigned (the kit's release build type has no signing config);
    - `<slug>.xcarchive`: `xcodebuild archive`, ad-hoc signed (no keychain identity, no profile);
-   - `manifest.json`: slug, version, build number, commit, whether the tree was dirty, and a SHA-256 per artifact;
+   - `manifest.json`: slug, version, build number, commit, whether the tree was dirty (if it was, the script prints
+     `git status --porcelain` to stderr first), and a SHA-256 per artifact;
    - `android.log`, `ios.log`.
    A failed platform doesn't stop the other; the script ends non-zero and prints that platform's errors.
 
