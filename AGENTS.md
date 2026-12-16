@@ -19,7 +19,8 @@ Read ADR 0001 before your first change.
 
 ## Before review
 - Flutter version: `.fvmrc` (3.44.9). Put that SDK's `bin` first on `PATH`.
-- Run `tool/check.sh` (pub get, `flutter analyze` on the workspace, `flutter test` in every member); for site code,
+- Run `tool/check.sh` (pub get, `flutter analyze` on the workspace, `flutter test` in every member, except the tests
+  tagged `screenshots`, which `tool/screenshots.sh` runs); for site code,
   `tool/check-sites.sh` (npm ci, Biome, tests, then build the test site and every site).
 - Inside the agent sandbox: set `HOME` to a folder under `$TMPDIR` (Dart's telemetry can't write `~/.dart-tool` and
   the analysis server dies), and use the shared `PUB_CACHE` at `/Volumes/Hermes/Studio/cache/pub-cache`; if pub can't

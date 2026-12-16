@@ -46,7 +46,12 @@ fi
 
 commit="$(git -C "$root" rev-parse HEAD)"
 dirty=0
-[ -z "$(git -C "$root" status --porcelain)" ] || dirty=1
+changed="$(git -C "$root" status --porcelain)"
+if [ -n "$changed" ]; then
+  dirty=1
+  echo "== the tree is dirty (manifest dirty: true); changed paths:" >&2
+  echo "$changed" >&2
+fi
 python3 "$root/tool/release/release.py" manifest "$out" "$slug" "$version" "$build" "$commit" "$dirty"
 
 for platform in "${failed[@]+"${failed[@]}"}"; do
