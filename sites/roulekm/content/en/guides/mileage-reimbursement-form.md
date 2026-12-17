@@ -379,6 +379,8 @@ the rate it applies is the IRS's, which may not be your employer's.
 - **The rate for your trips' dates**, on the IRS's Standard mileage rates page, if your employer uses the IRS rate.
 - **How the reimbursement is taxed**, if it's above the IRS rate or a flat allowance: your W-2 and our guide on
   [mileage reimbursement and taxes](/en/guides/is-mileage-reimbursement-taxable/).
+- **Working in California?** What state law says about your employer paying for work miles is in our guide to
+  [California mileage reimbursement](/en/guides/california-mileage-reimbursement/).
 
 Publications 463 and 15 on irs.gov explain the rules. For your own situation, ask your employer's payroll or expenses
 team, a tax professional or the IRS.

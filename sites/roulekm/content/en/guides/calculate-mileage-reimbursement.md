@@ -330,7 +330,9 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
   example, and that it may use the IRS standard rate for that.
 - **State law can go further.** In California, the Labor Commissioner's Office says an employee is entitled to be
   reimbursed for all expenses or losses incurred in direct consequence of carrying out their work duties (Labor Code
-  section 2802). For another state, check with its labor department.
+  section 2802); the methods and the wage claim are in our guide to
+  [California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). For another state, check
+  with its labor department.
 
 ## Worked example: a June–July 2026 expense report
 
