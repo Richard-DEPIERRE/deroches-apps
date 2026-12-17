@@ -309,8 +309,9 @@ have an IRS rate yet.
 - **Self-employed people** can use it instead of their actual car expenses. Among the IRS conditions: for a car you
   own, choose it in the first year the car is available for use in your business (for a car you lease, you keep it for
   the whole lease, renewals included); you can't use it for five or more cars used for business at the same time; and
-  business parking fees and tolls are deducted on top. Who can deduct mileage, and where it goes on the return, is in
-  our guide to the [mileage tax deduction](/en/guides/mileage-tax-deduction/).
+  business parking fees and tolls are deducted on top. Who can deduct mileage, where it goes on the return and
+  [how to calculate mileage for taxes](/en/guides/mileage-tax-deduction/) are in our guide to the mileage tax
+  deduction.
 - **Employers** can reimburse at the IRS rate. Under an accountable plan, an allowance up to the rate times the
   business miles you account for stays out of your taxable wages; above the rate, the extra is taxable. The plan rules
   are in our guide on [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/), and

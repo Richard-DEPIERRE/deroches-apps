@@ -3,8 +3,8 @@ title: 'Frais de déplacement professionnel : remboursement et calcul'
 description: 'Kilomètres, péage, parking, train, repas, hôtel : ce qui compte comme frais de déplacement professionnel, qui les rembourse et comment les calculer.'
 translation: frais-de-deplacement-professionnel
 type: guide
-published: 2026-12-12
-updated: 2026-12-12
+published: 2026-12-16
+updated: 2026-12-16
 factCheck: DAPP-632
 download: Roulekm garde chaque trajet professionnel avec sa date, son motif et ses kilomètres, et fait le total de l’année au barème ; Roulekm Pro l’exporte en PDF ou en CSV.
 related: [indemnite-kilometrique-employeur, frais-kilometriques-impots, justificatif-frais-kilometriques]
