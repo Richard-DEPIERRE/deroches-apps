@@ -492,7 +492,8 @@ If what your employer pays for a kind of vehicle over the tax year adds up to le
 nothing at all, section 231 of the Act gives you **mileage allowance relief** on the difference: income tax relief,
 claimed from HMRC, not from your employer. There's none for journeys as a passenger, in a company vehicle, for National
 Insurance, or for passenger payments below 5p. How it's worked out, how to claim it and how far back are in
-[mileage allowance relief for employees](/en/guides/mileage-allowance-relief/).
+[mileage allowance relief for employees](/en/guides/mileage-allowance-relief/). It is claimed online or on HMRC's form
+P87: see [the P87 form, step by step](/en/guides/p87-form/).
 
 ## Deadlines and records
 

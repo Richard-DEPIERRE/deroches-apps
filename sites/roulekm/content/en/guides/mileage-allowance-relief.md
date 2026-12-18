@@ -451,7 +451,7 @@ gov.uk's "Claim tax relief for your job expenses" guide, read on 14 November 202
 - **By post, on form P87.** P87 is HMRC's claim form for job expenses, mileage included, and the only form it accepts
   by post. A postal claim must be made within 4 years from the end of the tax year, the total expenses claimed for each
   tax year must be **£2,500 or less** (above that, a Self Assessment return is needed), and tax must have been paid in
-  that year.
+  that year. The form's boxes and what to send with it are in [how to fill in and send form P87](/en/guides/p87-form/).
 
 For the current tax year, HMRC usually changes the tax code. For earlier years, it either changes the tax code or pays a
 refund.

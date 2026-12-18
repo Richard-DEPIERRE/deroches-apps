@@ -272,7 +272,9 @@ Making Tax Digital software, keeps no receipts and doesn't apply a passenger rat
 - **Employees claiming tax relief from HMRC**, when the employer pays less than the approved rates or nothing: one log
   per job, and copies go with the claim. gov.uk says travel to and from your work doesn't count, unless it's a
   temporary place of work. The claim itself is in
-  [mileage allowance relief for employees](/en/guides/mileage-allowance-relief/).
+  [mileage allowance relief for employees](/en/guides/mileage-allowance-relief/). A claim on form P87 goes in with a copy
+  of the log showing the reason and the start and end postcodes of every journey: see
+  [what HMRC wants with form P87](/en/guides/p87-form/).
 - **Sole traders on the flat rate**: business miles per vehicle, kept as you go, for journeys made wholly and
   exclusively for the business (in HMRC's words, not private journeys "such as travel from home to work", nor journeys
   "that serve both a business and a private purpose"). The records aren't sent with the return, but HMRC can ask to
