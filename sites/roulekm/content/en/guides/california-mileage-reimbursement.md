@@ -388,7 +388,9 @@ On the federal side, the IRS's Publication 463 describes employees paid a salary
 must be paid "free and clear": its regulation's example is tools of the trade an employer requires, whose cost can't
 cut into the minimum or overtime wage (29 CFR 531.35). How the Department of Labor applies that to a car is in our guide
 to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/). State law can go further, as
-California's does. For another state, check with that state's labor department.
+California's does. New York works differently: its rule is about paying the reimbursement an employer agreed to, as
+our guide to [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/) explains. For another
+state, check with that state's labor department.
 
 ## Taxes
 

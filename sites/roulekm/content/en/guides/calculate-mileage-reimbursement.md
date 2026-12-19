@@ -331,8 +331,9 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
 - **State law can go further.** In California, the Labor Commissioner's Office says an employee is entitled to be
   reimbursed for all expenses or losses incurred in direct consequence of carrying out their work duties (Labor Code
   section 2802); the methods and the wage claim are in our guide to
-  [California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). For another state, check
-  with its labor department.
+  [California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). New York works differently:
+  see [New York's rule on agreed mileage reimbursements](/en/guides/new-york-mileage-reimbursement/). For another
+  state, check with its labor department.
 
 ## Worked example: a June–July 2026 expense report
 
