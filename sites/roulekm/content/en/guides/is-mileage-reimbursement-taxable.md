@@ -397,8 +397,10 @@ rate. These are the U.S. Department of Labor's Wage and Hour Division regulation
 **State law.** Some states have their own rules. In California, the Labor Commissioner's Office says an employee is
 entitled to be reimbursed for all expenses or losses incurred in direct consequence of carrying out their work duties
 (Labor Code section 2802); more in our guide to
-[California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). For any other state, check
-with its labor department.
+[California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). New York's rule is about
+paying a reimbursement the employer agreed to: see our guide to
+[New York mileage reimbursement](/en/guides/new-york-mileage-reimbursement/). For any other state, check with its
+labor department.
 
 This is general information on what the rules say. Whether your employer owes you a reimbursement is a question for
 your state's labor department, the Wage and Hour Division or an employment lawyer.
