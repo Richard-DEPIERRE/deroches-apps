@@ -316,7 +316,7 @@ car available; on the other two, a government car was authorized and available, 
 | **Total mileage** | | **308** | | **$175.16** |
 
 On the July 8 trip, the employee also paid a $6.00 road toll, which the FTR pays on top of the mileage: the claim comes
-to **$181.16**. The June trips stay at the January rates because that's when they began. Fuel isn't added: it's in the
+to **$181.16**. The June trips stay at the rates in force from January 1, 2026, because that's when they began. Fuel isn't added: it's in the
 rate.
 
 This only shows the arithmetic. Your agency's travel office checks your own voucher, and your travel authorization
