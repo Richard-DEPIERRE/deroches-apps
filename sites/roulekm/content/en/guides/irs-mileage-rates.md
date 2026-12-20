@@ -317,6 +317,8 @@ have an IRS rate yet.
   are in our guide on [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/), and
   the calculation itself, trip by trip, in our guide to
   [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
+- **Civilian employees of federal executive agencies on official travel** are reimbursed at GSA's rates under the
+  Federal Travel Regulation: see [the GSA mileage rate for federal travel](/en/guides/gsa-mileage-rate/).
 - **Most employees can't deduct unreimbursed mileage** on their federal return. Publication 463 says the deduction is
   suspended for tax years beginning after 2017, and Notice 2026-10 says a law of July 4, 2025 made that permanent, so
   it applies to 2026 too. The IRS names exceptions, such as Armed Forces reservists, qualified performing artists,
