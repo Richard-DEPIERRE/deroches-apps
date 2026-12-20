@@ -302,7 +302,9 @@ our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requireme
 
 **Your employer's policy sets the rate per mile.** The federal tax rules let a mileage allowance be paid at the IRS
 standard mileage rate, at a flat rate or on a stated schedule (Rev. Proc. 2019-46), and Publication 15-B says an
-employer may use the IRS rate to reimburse business use of a personal car.
+employer may use the IRS rate to reimburse business use of a personal car. Federal executive agencies pay their
+employees GSA's rates under the Federal Travel Regulation: see our guide to the
+[GSA mileage rate](/en/guides/gsa-mileage-rate/).
 
 **The IRS business rate for 2026** is 72.5 cents a mile (Notice 2026-10), then 76 cents (Announcement 2026-11). For a
 reimbursement, Announcement 2026-11 sets the 76-cent rate only when **both the driving and the payment are on or after

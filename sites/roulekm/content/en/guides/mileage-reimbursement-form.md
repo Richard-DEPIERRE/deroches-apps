@@ -273,7 +273,8 @@ The IRS rules accept any account book, diary, log, statement of expense, trip sh
 463 says your employer should tell you how it reimburses and which records to provide. Its sample mileage log is
 marked "not an official Internal Revenue form". An official form you may come across, Optional Form 1164 from
 the U.S. General Services Administration, is built for federal agencies: it asks for the department or bureau and a
-voucher number.
+voucher number. The rates per mile federal employees claim under the Federal Travel Regulation are in our guide to
+the [GSA mileage rate](/en/guides/gsa-mileage-rate/).
 
 ## The lines a mileage reimbursement form usually has
 
