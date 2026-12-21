@@ -389,8 +389,10 @@ must be paid "free and clear": its regulation's example is tools of the trade an
 cut into the minimum or overtime wage (29 CFR 531.35). How the Department of Labor applies that to a car is in our guide
 to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/). State law can go further, as
 California's does. New York works differently: its rule is about paying the reimbursement an employer agreed to, as
-our guide to [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/) explains. For another
-state, check with that state's labor department.
+our guide to [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/) explains. In Texas, the
+state's own mileage rate is for travel on state business; the private side is in our guide to
+[mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). For another state, check with that state's
+labor department.
 
 ## Taxes
 
