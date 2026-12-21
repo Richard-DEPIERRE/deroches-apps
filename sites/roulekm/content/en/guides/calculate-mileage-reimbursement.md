@@ -334,8 +334,11 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
   reimbursed for all expenses or losses incurred in direct consequence of carrying out their work duties (Labor Code
   section 2802); the methods and the wage claim are in our guide to
   [California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/). New York works differently:
-  see [New York's rule on agreed mileage reimbursements](/en/guides/new-york-mileage-reimbursement/). For another
-  state, check with its labor department.
+  see [New York's rule on agreed mileage reimbursements](/en/guides/new-york-mileage-reimbursement/). In Texas, the
+  state's own rate covers travel on state business, and the Texas Workforce Commission says employers don't have to
+  reimburse out-of-pocket business expenses: see
+  [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). For another state, check with its labor
+  department.
 
 ## Worked example: a June–July 2026 expense report
 
