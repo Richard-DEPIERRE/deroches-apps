@@ -391,8 +391,10 @@ to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbur
 California's does. New York works differently: its rule is about paying the reimbursement an employer agreed to, as
 our guide to [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/) explains. In Texas, the
 state's own mileage rate is for travel on state business; the private side is in our guide to
-[mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). For another state, check with that state's
-labor department.
+[mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). Washington's state rate is likewise for
+travel on state business, as our guide to
+[mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/) explains with the private
+side. For another state, check with that state's labor department.
 
 ## Taxes
 
