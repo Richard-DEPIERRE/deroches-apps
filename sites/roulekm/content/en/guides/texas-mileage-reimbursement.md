@@ -400,6 +400,9 @@ apart from the exceptions it names, such as certain educators. Ask a tax profess
 - **New York**: Labor Law section 198-c makes it a misdemeanor for an employer to fail to pay benefits or wage
   supplements it agreed to, reimbursement for expenses included, within 30 days after they're due. See
   [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/).
+- **Washington**: the state's own mileage rate is for travel on state business, and its Department of Labor &
+  Industries says reimbursements for purchases made for the business are given at the business's discretion. See
+  [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/).
 
 ## What to check for your own case
 

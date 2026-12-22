@@ -337,8 +337,11 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
   see [New York's rule on agreed mileage reimbursements](/en/guides/new-york-mileage-reimbursement/). In Texas, the
   state's own rate covers travel on state business, and the Texas Workforce Commission says employers don't have to
   reimburse out-of-pocket business expenses: see
-  [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). For another state, check with its labor
-  department.
+  [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). In Washington, the state's own rate also
+  covers travel on state business, and the Department of Labor & Industries says reimbursements for purchases made for
+  the business are given at the business's discretion: see
+  [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/). For another state, check
+  with its labor department.
 
 ## Worked example: a June–July 2026 expense report
 
