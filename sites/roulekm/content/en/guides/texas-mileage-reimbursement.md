@@ -403,6 +403,8 @@ apart from the exceptions it names, such as certain educators. Ask a tax profess
 - **Washington**: the state's own mileage rate is for travel on state business, and its Department of Labor &
   Industries says reimbursements for purchases made for the business are given at the business's discretion. See
   [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/).
+- **Florida**: its statute sets a fixed 44.5 cents a mile for public travel in a personal car, not tied to the IRS
+  rate. See [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
 
 ## What to check for your own case
 

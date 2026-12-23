@@ -361,6 +361,7 @@ apart from the exceptions it names, such as certain educators. Ask a tax profess
 - **California**: see [California's mileage reimbursement rule](/en/guides/california-mileage-reimbursement/).
 - **New York**: see [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/).
 - **Texas**: see [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/).
+- **Florida**: see [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
 
 ## What to check for your own case
 
