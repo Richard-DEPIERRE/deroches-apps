@@ -394,7 +394,9 @@ state's own mileage rate is for travel on state business; the private side is in
 [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). Washington's state rate is likewise for
 travel on state business, as our guide to
 [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/) explains with the private
-side. For another state, check with that state's labor department.
+side. Florida's statute sets a fixed 44.5 cents a mile for public travel, as our guide to
+[mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/) explains. For another state, check with
+that state's labor department.
 
 ## Taxes
 

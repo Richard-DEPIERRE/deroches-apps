@@ -325,6 +325,9 @@ have an IRS rate yet.
 - **Washington State employees** driving their own car on state business are reimbursed at up to the rate the state's
   Office of Financial Management sets, which gives the IRS bulletin announcing the 76-cent rate as its source from
   July 1, 2026: see [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/).
+- **Florida public employees** driving their own car on public business are paid under a state statute that sets a
+  fixed 44.5 cents a mile, not tied to the IRS rate; some local bodies, such as counties and school boards, may set
+  their own rate. See [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
 - **Most employees can't deduct unreimbursed mileage** on their federal return. Publication 463 says the deduction is
   suspended for tax years beginning after 2017, and Notice 2026-10 says a law of July 4, 2025 made that permanent, so
   it applies to 2026 too. The IRS names exceptions, such as Armed Forces reservists, qualified performing artists,
