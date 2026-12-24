@@ -236,6 +236,8 @@ your agency reimburses you under FTR Part 301-10, Subpart D.
 If you don't work for a federal agency but your employer's policy pays "the GSA rate" or "the federal rate", that
 policy is what sets the rate, the trips it pays and what to hand in. Your employer can say which rate it means, and the
 general method is in our guide to [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
+The State of Oregon, for example, pays its own travelers the GSA rates, full or reduced, under its statewide travel
+policy: see our guide to [mileage reimbursement in Oregon](/en/guides/oregon-mileage-reimbursement/).
 
 ## Which rate fits your trip
 

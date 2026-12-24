@@ -358,6 +358,7 @@ office about your own pay slip, and a tax professional about your own return.
 - **New York**: see [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/).
 - **Texas**: see [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/).
 - **Washington**: see [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/).
+- **Oregon**: see [mileage reimbursement in Oregon](/en/guides/oregon-mileage-reimbursement/).
 
 ## What to check for your own case
 
