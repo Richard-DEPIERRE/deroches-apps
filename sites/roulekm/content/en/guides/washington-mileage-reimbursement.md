@@ -362,6 +362,8 @@ apart from the exceptions it names, such as certain educators. Ask a tax profess
 - **New York**: see [mileage reimbursement in New York](/en/guides/new-york-mileage-reimbursement/).
 - **Texas**: see [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/).
 - **Florida**: see [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
+- **Oregon**: next door, the state pays travel on state business at the GSA rate, full or reduced; see
+  [mileage reimbursement in Oregon](/en/guides/oregon-mileage-reimbursement/).
 
 ## What to check for your own case
 
