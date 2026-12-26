@@ -331,7 +331,8 @@ have an IRS rate yet.
 - **Most employees can't deduct unreimbursed mileage** on their federal return. Publication 463 says the deduction is
   suspended for tax years beginning after 2017, and Notice 2026-10 says a law of July 4, 2025 made that permanent, so
   it applies to 2026 too. The IRS names exceptions, such as Armed Forces reservists, qualified performing artists,
-  fee-basis state or local government officials and eligible educators.
+  fee-basis state or local government officials and eligible educators. The form the first three file, and how its
+  vehicle part uses these rates, is in our guide to [filling in Form 2106](/en/guides/form-2106/).
 
 ## What to check for your own case
 

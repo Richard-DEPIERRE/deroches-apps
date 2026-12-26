@@ -448,7 +448,8 @@ instructions (2025) say the form may be used only by:
 
 Notice 2026-10 also names eligible educators, who can deduct certain unreimbursed employee travel expenses under their
 own rules. Each group has its own definition and conditions, set out in the Form 2106 instructions, Publication 463
-and Notice 2026-10.
+and Notice 2026-10. The form itself, from who files it to its vehicle part line by line, is in our guide to
+[Form 2106 for the employees who can still use it](/en/guides/form-2106/).
 
 **If your employer reimburses you.** That goes through your employer's accountable plan, not your deduction. When the plan's
 three rules are met (a business connection, an adequate accounting within a reasonable time, and any excess returned),

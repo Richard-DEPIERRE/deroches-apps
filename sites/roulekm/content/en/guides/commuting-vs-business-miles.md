@@ -359,6 +359,8 @@ business and what's commuting: you choose which trips to log.
   business, commuting and other miles on separate lines (Part IV, line 44). IRS Topic no. 510 says most employees can't
   deduct unreimbursed car expenses on a federal return, with a few exceptions that include the self-employed: see
   [the mileage tax deduction, who can claim it and how](/en/guides/mileage-tax-deduction/).
+  The employees in those exceptions, such as Armed Forces reservists, report their miles on
+  [Form 2106, whose vehicle part asks for business, commuting and other miles](/en/guides/form-2106/) too.
 - **The log.** Commuting stays out of the business log, but it still counts in the car's total miles for the year.
   What each entry needs is in our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/).
 
