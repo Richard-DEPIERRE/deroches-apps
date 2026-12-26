@@ -352,7 +352,8 @@ against that year's 70.
 
 **Paid less than the IRS rate?** Under an accountable plan the whole amount stays out of your wages, but most employees
 can't deduct the difference on their own return. That rule, and the few exceptions, are in our guide to the
-[mileage tax deduction](/en/guides/mileage-tax-deduction/).
+[mileage tax deduction](/en/guides/mileage-tax-deduction/). For the groups the IRS lets file it, how line 7 treats
+what the employer paid back is in our guide to [Form 2106, line by line](/en/guides/form-2106/).
 
 If you're reimbursed per mile, Roulekm (coming soon to iPhone and Android) logs each business trip with its date,
 purpose and distance and applies the IRS standard rate by date: 72.5 cents before July 1, 2026 and 76 cents from then on.
