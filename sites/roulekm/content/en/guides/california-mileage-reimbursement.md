@@ -397,8 +397,10 @@ travel on state business, as our guide to
 side. Florida's statute sets a fixed 44.5 cents a mile for public travel, as our guide to
 [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/) explains. Oregon pays travel on state
 business at the GSA rate, as our guide to
-[mileage reimbursement in Oregon](/en/guides/oregon-mileage-reimbursement/) explains with the private side. For another
-state, check with that state's labor department.
+[mileage reimbursement in Oregon](/en/guides/oregon-mileage-reimbursement/) explains with the private side. Illinois has
+a statutory duty too: its Wage Payment and Collection Act makes employers reimburse necessary expenditures, as our guide
+to [mileage reimbursement in Illinois](/en/guides/illinois-mileage-reimbursement/) explains with the state's own rate.
+For another state, check with that state's labor department.
 
 ## Taxes
 

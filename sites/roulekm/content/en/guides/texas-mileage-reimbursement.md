@@ -405,6 +405,8 @@ apart from the exceptions it names, such as certain educators. Ask a tax profess
   [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/).
 - **Florida**: its statute sets a fixed 44.5 cents a mile for public travel in a personal car, not tied to the IRS
   rate. See [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
+- **Illinois**: its Wage Payment and Collection Act makes employers reimburse necessary expenditures, and state
+  employees are paid the GSA rate. See [mileage reimbursement in Illinois](/en/guides/illinois-mileage-reimbursement/).
 
 ## What to check for your own case
 
