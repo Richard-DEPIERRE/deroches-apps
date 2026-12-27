@@ -340,8 +340,10 @@ under conditions set by Rev. Proc. 2019-46. This page covers the plain per-mile 
   [mileage reimbursement in Texas](/en/guides/texas-mileage-reimbursement/). In Washington, the state's own rate also
   covers travel on state business, and the Department of Labor & Industries says reimbursements for purchases made for
   the business are given at the business's discretion: see
-  [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/). For another state, check
-  with its labor department.
+  [mileage reimbursement in Washington State](/en/guides/washington-mileage-reimbursement/). In Illinois, the Wage
+  Payment and Collection Act makes employers reimburse necessary expenditures submitted within 30 days: see
+  [mileage reimbursement in Illinois](/en/guides/illinois-mileage-reimbursement/). For another state, check with its
+  labor department.
 
 ## Worked example: a June–July 2026 expense report
 

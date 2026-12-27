@@ -328,6 +328,9 @@ have an IRS rate yet.
 - **Florida public employees** driving their own car on public business are paid under a state statute that sets a
   fixed 44.5 cents a mile, not tied to the IRS rate; some local bodies, such as counties and school boards, may set
   their own rate. See [mileage reimbursement in Florida](/en/guides/florida-mileage-reimbursement/).
+- **State of Illinois employees** driving their own car on official business are paid the GSA rate, as the state's
+  Department of Central Management Services announces it: in 2026 the same 72.5 and 76 cents as the IRS business rate.
+  See [mileage reimbursement in Illinois](/en/guides/illinois-mileage-reimbursement/).
 - **Most employees can't deduct unreimbursed mileage** on their federal return. Publication 463 says the deduction is
   suspended for tax years beginning after 2017, and Notice 2026-10 says a law of July 4, 2025 made that permanent, so
   it applies to 2026 too. The IRS names exceptions, such as Armed Forces reservists, qualified performing artists,
