@@ -247,6 +247,10 @@ place de stationnement…).
 | **Factures du véhicule** (achat, entretien, réparations) **et contrat d’assurance** | Le véhicule utilisé et son usage : le service peut les demander si vous appliquez le barème |
 | **Note explicative**, si votre domicile est à plus de 40 km du travail | Les raisons de cet éloignement : elle, au contraire, se joint à la déclaration |
 
+Si vous déduisez les dépenses réelles de la voiture plutôt que le barème, chaque dépense de l’année demande sa pièce :
+notre guide sur [le calcul des frais réels d’une voiture](/guides/frais-reels-voiture/) liste ces dépenses et la part
+professionnelle à retenir.
+
 Vous roulez en voiture 100 % électrique ? Notre guide sur [les frais réels d’une voiture
 électrique](/guides/frais-reels-voiture-electrique/) montre où lire sa puissance sur la carte grise et comment le
 barème s’applique à ce véhicule.

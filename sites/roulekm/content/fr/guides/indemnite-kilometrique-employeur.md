@@ -319,7 +319,9 @@ Si vous choisissez de déclarer vos **frais réels**, la règle change : vous de
 imposable les indemnités et remboursements de frais versés par votre employeur, même pour des déplacements faits avec
 votre voiture personnelle, et déclarer vos frais réels, kilomètres compris. Nos guides sur [le tableau des frais
 kilométriques](/guides/tableau-frais-kilometriques/) et sur [les justificatifs à
-garder](/guides/justificatif-frais-kilometriques/) expliquent ce calcul et les pièces à conserver. La déclaration des
+garder](/guides/justificatif-frais-kilometriques/) expliquent ce calcul et les pièces à conserver. La part voiture peut
+aussi se chiffrer aux dépenses réelles plutôt qu’au barème : notre guide sur [le calcul des frais réels d’une
+voiture](/guides/frais-reels-voiture/) compare les deux méthodes. La déclaration des
 revenus de 2026 débutera en avril 2027. Pour comparer la déduction de 10 % et les frais réels en tenant compte de ces
 remboursements, et voir dans quelle case les déclarer, lisez notre guide sur [les frais kilométriques aux
 impôts](/guides/frais-kilometriques-impots/).
