@@ -366,6 +366,8 @@ En une ligne chacune, les autres règles du barème :
   kilomètres.
 - **Ce que le barème comprend** : la dépréciation, l’entretien et les réparations, les pneus, le carburant et
   l’assurance. Les péages, le stationnement et les intérêts d’un crédit pour la voiture s’y ajoutent, sur justificatifs.
+  Pour chiffrer plutôt les dépenses réelles de la voiture, voyez notre guide sur [le calcul des frais réels d’une
+  voiture, barème ou dépenses réelles](/guides/frais-reels-voiture/).
 
 **Pour vos trajets de 2026**, à déclarer au printemps 2027 : au 25 novembre 2026, le barème des revenus de 2026 n’est
 pas encore publié (le texte du barème n’a pas changé depuis avril 2023). Vérifiez celui qui s’applique au moment de

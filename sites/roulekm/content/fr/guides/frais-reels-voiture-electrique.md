@@ -291,7 +291,8 @@ Pour une voiture électrique, le BOFiP est explicite : la **location de la batte
 recharge** (la fourniture d’électricité) comptent comme des frais de carburant. Ils sont donc inclus dans le barème et
 « ne peuvent donner lieu à une déduction complémentaire pour leur montant réel et justifié ». La brochure fiscale 2026
 et l’aide du simulateur d’impots.gouv.fr disent la même chose. Le texte ne fait pas de différence selon l’endroit où
-vous rechargez, à domicile ou sur une borne.
+vous rechargez, à domicile ou sur une borne. Pour comparer le barème aux dépenses réelles d’une voiture, notre guide
+sur [le calcul des frais réels d’une voiture](/guides/frais-reels-voiture/) chiffre les deux méthodes.
 
 Ce qui peut s’ajouter au barème, sur justificatifs :
 
