@@ -397,6 +397,10 @@ The same driving and the same 30p a mile in the 2026 to 2027 tax year would give
 55p, plus 1,200 × 25p) and relief on £2,440. If an employer pays nothing at all, the relief is on the whole approved
 amount.
 
+NHS staff in England on Agenda for Change terms are paid the NHS's own rates per mile, which can come to more or less
+than the approved amount depending on the year's miles: the comparison is worked through in our guide to
+[NHS mileage rates](/en/guides/nhs-mileage-rates/).
+
 ## What counts as business travel, and what doesn't
 
 The Act ties "business travel" to the journeys an employee could deduct as travel expenses: travel in the course of the
