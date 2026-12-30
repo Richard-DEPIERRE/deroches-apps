@@ -316,7 +316,9 @@ can tell you which rate it uses for journeys either side of a change.
 The advisory fuel rates cover **fuel only**, and only in a **car the employer provides**. gov.uk puts it plainly:
 "These rates only apply to employees using a company car." They don't apply to vans, and they don't apply to your own
 car: for your own car, the rates are HMRC's approved mileage rates, which cover the whole cost of running it, as
-explained in [HMRC mileage rates for every vehicle and case](/en/guides/hmrc-mileage-rates/).
+explained in [HMRC mileage rates for every vehicle and case](/en/guides/hmrc-mileage-rates/). A fuel-only rate per
+mile paid with a car allowance for your own car is a mileage allowance payment, measured against those approved rates:
+see [car allowance tax and your business miles](/en/guides/car-allowance-tax/).
 
 An employer uses them in two situations.
 
