@@ -212,8 +212,21 @@ sources:
       relevant amount is £5,000." Chapter 12, 12.1: "From 6 April 2017 where a car benefit is provided as part of optional
       remuneration arrangements the amount of the benefit treated as earnings from the employment is the greater of the:
       value of the benefit worked out under the normal rules ...; amount of any salary or cash pay foregone".
+  - title: 'Income Tax (Earnings and Pensions) Act 2003, sections 229 (Mileage allowance payments) and 231 (Mileage allowance relief)'
+    publisher: legislation.gov.uk (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/2003/1/section/229
+    source_date: version in force from 2026-07-15 (latest available revised text)
+    read: 2026-12-30
+    supports: >-
+      s.229(2): "Mileage allowance payments are amounts, other than passenger payments ..., paid to an employee for expenses
+      related to the employee's use of such a vehicle for business travel". s.229(3): approved "if, or to the extent
+      that, for a tax year, the total amount of all such payments ... does not exceed the approved amount". s.231(1)-(2):
+      relief where "the total amount of all mileage allowance payments, if any, made to the employee for the kind of
+      vehicle in question for the tax year is less than the approved amount"; the amount is the difference between the
+      two.
 # Citation record (CE-FACT-CHECK, DAPP-796). Sources are numbered from 1 in the order above.
-# All sources are HMRC's (GOV.UK): no other official publisher covers UK employment income tax. Independent
+# Sources 1-17 are HMRC's (GOV.UK); source 18 is the Act itself (legislation.gov.uk), the independent second source for
+# the MAP definition and the relief calculation. Independent
 # documents of HMRC's (the Employment Income Manual, the National Insurance Manual, employer guide 480, GOV.UK
 # mainstream guides) count as separate sources only where their wording differs; where one restates another it is
 # counted once, noted per claim.
@@ -228,19 +241,19 @@ citations:
   - claim: 'A fixed monthly amount not calculated on the basis of business mileage (estimates included), or a payment to compensate for no longer having a company car, is not a mileage allowance payment: it is normal earnings within PAYE (income tax through payroll), and cannot later be partly reclassified as expenses.'
     topic: tax
     period: no figure (ITEPA 2003 ss.229, 359; as of 2026-12-30)
-    sources: [1]  # EIM31365 (4) applies it (balancing amount "taxable as earnings ... subject to PAYE"); NIM05817 (11) says the same of company-car compensation for NICs
+    sources: [1, 18]  # 18 defines MAPs as expenses of business travel, from which EIM31215 draws its exclusions; EIM31365 (4) applies it (balancing amount "taxable as earnings ... subject to PAYE"); NIM05817 (11) says the same of company-car compensation for NICs
     recheck: 2027-12-30
     checked: 2026-12-30 by content-editor
   - claim: 'A lump sum can be a mileage allowance payment if it is aimed at covering only the business proportion of the car''s standing costs, on estimates that are reasonable when made and reviewed during the year; MAPs can combine a monthly lump sum, a per-mile rate and a separate fuel rate per mile; a per-mile rate for business travel is a MAP.'
     topic: tax
     period: no figure (as of 2026-12-30)
-    sources: [2, 3, 9]
+    sources: [2, 3, 9, 18]
     recheck: 2027-12-30
     checked: 2026-12-30 by content-editor
   - claim: 'Mileage allowance relief is the approved amount less the mileage allowance payments actually received; payments that are not MAPs (a balancing amount taxed as earnings) do not reduce it; no claim for actual costs instead.'
     topic: tax
     period: no figure (ITEPA 2003 s.231; as of 2026-12-30)
-    sources: [4, 5, 9, 10]
+    sources: [4, 5, 9, 10, 18]
     recheck: 2027-12-30
     checked: 2026-12-30 by content-editor
   - claim: 'HMRC approved mileage rates for cars and vans in the 2026 to 2027 tax year: 55p a mile for the first 10,000 business miles, 25p after; all cars and vans counted together; approved amount = business miles x rate; above it the employer reports on P11D or taxes the excess through payroll; below it Mileage Allowance Relief on the rest.'
