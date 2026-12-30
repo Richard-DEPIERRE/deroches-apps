@@ -452,7 +452,9 @@ chapter 3 of HMRC's guide 490 (listed in the sources below).
 business mile paid on actual miles, a lump sum towards the business share of the car's standing costs, or a mix, for
 example a monthly lump sum with a lower rate per mile and a separate fuel rate. In the NHS in England, the rates for
 staff on Agenda for Change terms are set in the NHS Terms and Conditions of Service Handbook: see our guide to
-[NHS mileage rates](/en/guides/nhs-mileage-rates/).
+[NHS mileage rates](/en/guides/nhs-mileage-rates/). A fixed monthly car allowance that isn't worked out from your
+business mileage is taxed as pay instead: see
+[how a car allowance is taxed, and your business miles](/en/guides/car-allowance-tax/).
 
 **HMRC's approved rates set how much is tax-free.** For 2026 to 2027 they are 55p a mile for the first 10,000 business
 miles by car or van and 25p after that (24p for motorcycles, 20p for bicycles); every rate, past years included, is in

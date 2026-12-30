@@ -372,6 +372,9 @@ HMRC's manual works it out like this, separately for each kind of vehicle:
 3. Take away what the **employer paid** for those miles. If something is left, that is the amount of mileage allowance
    relief. If the employer paid more than the approved amount, there is no relief, and the excess is taxable.
 
+Paid a monthly car allowance as well? Whether it comes off in step 3 depends on what kind of payment it is: see
+[car allowance tax and your business miles](/en/guides/car-allowance-tax/).
+
 The relief is a deduction from your earnings, so what it is worth in tax depends on the rate of income tax you pay.
 gov.uk's own example: £60 of relief at a 20% tax rate is worth £12. You must have paid tax in that year, and the relief
 can't be worth more than the tax you paid.
