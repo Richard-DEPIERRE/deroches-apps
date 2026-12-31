@@ -4,7 +4,7 @@ description: 'Illinois law makes employers reimburse necessary work expenses, cl
 translation: illinois-mileage-reimbursement
 type: guide
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-31
 factCheck: DAPP-764
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, so your miles are ready to hand in within the 30 days."
 related: [california-mileage-reimbursement, irs-mileage-rates, commuting-vs-business-miles]
@@ -144,7 +144,42 @@ sources:
     supports: >-
       On the business mileage rate: "You may use this rate to reimburse an employee for business use of a personal
       vehicle".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 13). Read on
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+  - title: 'GSA Bulletin FTR 27-02, Calendar Year (CY) 2027 Privately Owned Vehicle (POV) Mileage Reimbursement Rates and Standard Mileage Rate for Moving Purposes (Relocation Allowances)'
+    publisher: U.S. General Services Administration, Office of Government-wide Policy (gsa.gov)
+    url: https://www.gsa.gov/policy-regulations/regulations/federal-travel-regulation/ftr-and-related-files/gsa-bulletin-ftr-2702
+    source_date: 2026-12-28 (page last updated 2026-12-30)
+    read: 2026-12-31
+    supports: >-
+      "the POV rate will be 76.5 cents per mile"; "the POA rate when a Government-furnished automobile is available and
+      authorized will be 22.5 cents per mile"; "applies to travel and relocation performed on or after January 1, 2027,
+      through December 31, 2027."
+  - title: 'Travel (FY 2027 Travel Guide Updates)'
+    publisher: Illinois Department of Central Management Services (cms.illinois.gov)
+    url: https://cms.illinois.gov/employees/travel.html
+    source_date: no date on the page; as shown on 2026-12-31
+    read: 2026-12-31
+    supports: >-
+      "FY 2027 Travel Guide Updates": "Travel Update #27-01 Mileage Reimbursement", "#27-02 FY27 Travel Guide for State of
+      Illinois Employees", "#27-03 Car Rental Agreement – Hertz"; no later mileage update. 27-01, re-read the same day:
+      the rate "will increase from 72.5 cents per mile to 76 cents per mile effective July 1, 2026".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 17). Read on
 # 2026-12-27 with curl (HTTP 200): labor.illinois.gov (pages; PDFs through pdftotext), cms.illinois.gov, govinfo.gov
 # (PDFs through pdftotext), gsa.gov, irs.gov.
 # Not readable on 2026-12-27: ilga.gov, the Illinois General Assembly's site (curl 000 on www.ilga.gov and ilga.gov;
@@ -167,6 +202,10 @@ sources:
 # drive is a "necessary expenditure"; no claim about how IDOL handles an expense claim (its claim form lists unpaid
 # wages, vacation pay, bonus, commissions and illegal deductions, and doesn't name expenses); no claim about city,
 # county or other public employers; no previous state rate (26-04 says both 67 and 70 cents); no phone number.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 14 to 17 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it. 16 is GSA's 2027 bulletin, 17 CMS's list of travel updates as read
+# today. The Roulekm sentence now says its two rates are 2026's (the app has no 2027 rate until DAPP-809).
 citations:
   - claim: 'Since January 1, 2019, the Illinois Wage Payment and Collection Act (section 9.5, from Public Act 100-1094) makes employers reimburse an employee for all necessary expenditures or losses incurred within the scope of employment and directly related to services performed for the employer.'
     topic: law
@@ -192,17 +231,17 @@ citations:
     sources: [3]  # single source: IDOL's own page on the Act
     recheck: 2027-06-27 (page undated)
     checked: 2026-12-27 by content-editor
-  - claim: 'State of Illinois mileage rate for a personal vehicle on official business: 72.5 cents a mile for travel on or after January 1, 2026, 76 cents a mile from July 1, 2026; set at the GSA rate under 80 Ill. Adm. Code 3000.300(f)(2) and 2800.620 (CMS travel updates 26-04 and 27-01, Travel Reimbursement Schedule); no 2027 rate published by CMS, GSA or the IRS as of December 27, 2026.'
+  - claim: 'State of Illinois mileage rate for a personal vehicle on official business: 72.5 cents a mile for travel on or after January 1, 2026, 76 cents a mile from July 1, 2026; set at the GSA rate under 80 Ill. Adm. Code 3000.300(f)(2) and 2800.620 (CMS travel updates 26-04 and 27-01, Travel Reimbursement Schedule)'
     topic: money
-    period: calendar 2026, two halves; 2027 status as of 2026-12-27
+    period: calendar 2026, two halves
     sources: [6, 7, 8, 9, 12]
-    recheck: 2026-12-28 on publish day; correction once GSA publishes its 2027 rate and CMS issues its travel update (with irs-mileage-rates, gsa-mileage-rate and the other state guides)
+    recheck: when CMS issues its 2027 mileage update (see the 2027 claim)
     checked: 2026-12-27 by content-editor
   - claim: 'IRS 2026 business rate: 72.5 cents to June 30, 76 cents from July 1 (for an allowance, only when both the driving and the payment are on or after July 1, 2026); an employer may use it to reimburse business use of a personal vehicle; the same figures as the Illinois state rate in 2026.'
     topic: tax
     period: tax year 2026, two halves
     sources: [10, 11, 13, 6, 7]
-    recheck: 2026-12-28 on publish day; correction when the IRS publishes the 2027 rate
+    recheck: no change expected (past period)
     checked: 2026-12-27 by content-editor
   - claim: 'Example (fictional): State of Illinois employee based in Springfield; Tue June 9 Springfield-Peoria-Springfield 148 mi at 72.5 cents = $107.30; Thu June 25 Springfield-Champaign-Springfield 172 mi = $124.70; Tue July 7 Springfield-Decatur-Springfield 80 mi at 76 cents = $60.80; Wed July 22 Springfield-Bloomington-Springfield 138 mi = $104.88; total 538 mi, $397.68 (all at 72.5 cents it would be $390.05).'
     topic: money
@@ -216,6 +255,18 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/totals.dart line 155 (rate looked up by trip date), l10n/roulekm_localizations_en.dart (proPdf, proCsv); no custom-rate setting in lib/']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-27 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [14, 15]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
+  - claim: 'On December 31, 2026, CMS had issued no mileage update after Travel Update 27-01 (76 cents from July 1, 2026); GSA''s 2027 POV rate is 76.5 cents a mile for travel on or after January 1, 2027 (Bulletin FTR 27-02), the same figure as the 2027 IRS business rate.'
+    topic: money
+    period: 2027 status as of 2026-12-31
+    sources: [17, 16, 14, 15]  # 16 is GSA's only text on its 2027 rate read for this page
+    recheck: 2027-01-15 (CMS's 2027 travel update)
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **Since January 1, 2019, Illinois law makes employers reimburse "necessary expenditures or losses" that an
@@ -255,8 +306,8 @@ rules are as the official pages put them, checked on December 27, 2026.
 
 For miles, the documentation your employer asks for is set by its policy. Roulekm (coming soon to iPhone and Android)
 logs each work trip with its date, start, end, purpose and miles, per vehicle, so the record is ready to hand in within
-the 30 days, and it totals your miles at the IRS business rate for each trip's date: 72.5 cents before July 1, 2026 and 76 cents from then on,
-which in 2026 are the same figures as the Illinois state rate. It has no custom rate, so it doesn't apply your
+the 30 days, and it totals your miles at the IRS business rate for each trip's date: for 2026, 72.5 cents before July 1
+and 76 cents from July 1, the same figures as the Illinois state rate. It has no custom rate, so it doesn't apply your
 employer's own rate if that's different. Roulekm Pro exports the year's log as a PDF or a CSV. It doesn't file
 anything for you, and the places are what you type.
 
@@ -283,8 +334,10 @@ anything for you, and the places are what you type.
 - **The same figures as the IRS in 2026.** The IRS business rate for 2026 is also 72.5 cents, then 76 cents
   ([IRS mileage rates for 2026](/en/guides/irs-mileage-rates/)). For an allowance, the IRS applies 76 cents only when
   **both the driving and the payment are on or after July 1, 2026**; the state goes by the date of travel.
-- **The 2027 rate isn't out yet.** On December 27, 2026, neither CMS nor GSA listed a 2027 rate, and the IRS hadn't
-  announced its own. We'll update this page when they do.
+- **The 2027 state rate isn't out yet.** On December 31, 2026, CMS listed no mileage update after Travel Update 27-01
+  (the 76 cents from July 1, 2026). GSA has published 76.5 cents a mile for travel from January 1, 2027 (Bulletin FTR
+  27-02), the same figure as the IRS business rate for 2027 (Notice 2027-2). We'll update this page when CMS announces
+  the state's 2027 rate.
 
 ## Worked example: trips on both sides of July 1, 2026
 

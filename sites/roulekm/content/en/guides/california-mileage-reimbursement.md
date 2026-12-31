@@ -4,7 +4,7 @@ description: 'California employers must reimburse the cost of driving your own c
 translation: california-mileage-reimbursement
 type: guide
 published: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 factCheck: DAPP-656
 download: "Roulekm logs each work trip with its date, places, purpose and miles, and values them at the IRS rate for each trip's date."
 related: [calculate-mileage-reimbursement, commuting-vs-business-miles, is-mileage-reimbursement-taxable]
@@ -147,7 +147,24 @@ sources:
       provide tools of the trade which will be used in or are specifically required for the performance of the
       employer's particular work, there would be a violation of the Act in any workweek when the cost of such tools
       purchased by the employee cuts into the minimum or overtime wages required to be paid him under the Act."
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 12). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 14). Every page
 # was read with curl on 2026-12-17: dir.ca.gov, irs.gov, calhr.ca.gov, static.case.law and the eCFR versioner API
 # answered 200 (the eCFR web page answers a captcha); the DLSE manual was read with pdftotext. Not readable on 2026-12-17: leginfo.legislature.ca.gov (403), so Labor Code sections 2802
 # and 2804 are cited as the Labor Commissioner's pages quote them (1, 2); dir.ca.gov/dlse/faq_reimbursements.htm is a
@@ -168,6 +185,9 @@ sources:
 # Wording limits kept: no California source read says in so many words that the ordinary commute is outside section
 # 2802, so the guide says the California pages don't single it out and gives the IRS line and CalHR's policy as reference
 # points only. No source read says how many California employers use the IRS rate, so the guide doesn't say it.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 13 to 14 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it.
 citations:
   - claim: 'California: an employer must reimburse an employee for the necessary expenses or losses incurred in direct consequence of doing the job (Labor Code section 2802); the test is whether the expense was incurred within the course and scope of employment.'
     topic: law
@@ -217,11 +237,11 @@ citations:
     sources: [3, 2]  # 2 repeats the salary-and-commission point only
     recheck: 2027-12-17
     checked: 2026-12-17 by content-editor
-  - claim: '2026 IRS business standard mileage rate: 72.5 cents a mile for driving before July 1, 2026; 76 cents for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026. As of December 17, 2026 the IRS had not announced a rate for 2027.'
+  - claim: '2026 IRS business standard mileage rate: 72.5 cents a mile for driving before July 1, 2026; 76 cents for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026.'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-17
+    period: tax year 2026, two halves
     sources: [5, 6, 7, 8]
-    recheck: 2026-12-18 on publish day; correction once the IRS publishes the 2027 rate (with irs-mileage-rates)
+    recheck: no change expected (past period)
     checked: 2026-12-17 by content-editor
   - claim: 'Commuting: the California pages read don''t single out the ordinary commute; the IRS treats the drive between home and the regular workplace as personal commuting however far; the State of California''s own policy pays its employees sent to another work location for the miles beyond their normal commute.'
     topic: law
@@ -259,6 +279,12 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/logbook.dart (Route: from, to, purpose, distance, roundTrip; counted = distance x 2; no cost fields), lib/src/data/totals.dart (RateSystem.us: irsSource), l10n/roulekm_localizations_en.dart (proPdf, proCsv)']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-17 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [13, 14]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **Yes. In California, an employer has to reimburse an employee's necessary costs of doing the job, and that includes
@@ -329,8 +355,8 @@ for a raise in salary or commission that turns out too small.
 
 **The IRS rate, if your employer uses it.** The IRS business rate for 2026 is 72.5 cents a mile (Notice 2026-10), then
 76 cents (Announcement 2026-11). For a reimbursement, 76 cents applies only when **both the driving and the payment are
-on or after July 1, 2026**: June miles paid in July stay at 72.5 cents. As of December 17, 2026, the IRS hasn't
-announced a rate for 2027. Every rate and date is on our page of [IRS mileage rates for 2026](/en/guides/irs-mileage-rates/),
+on or after July 1, 2026**: June miles paid in July stay at 72.5 cents. For driving from January 1, 2027, the IRS
+business rate is 76.5 cents a mile (Notice 2027-2, checked on December 31, 2026). Every rate and date is on our page of [IRS mileage rates for 2026](/en/guides/irs-mileage-rates/),
 and the arithmetic of a claim, commute offset included, in our guide to
 [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
 

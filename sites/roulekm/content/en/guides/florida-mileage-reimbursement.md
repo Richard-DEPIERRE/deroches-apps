@@ -4,7 +4,7 @@ description: 'Florida law sets 44.5 cents a mile for public travel in a personal
 translation: florida-mileage-reimbursement
 type: guide
 published: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-31
 factCheck: DAPP-720
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, so the miles for your travel voucher are ready to add up."
 related: [texas-mileage-reimbursement, washington-mileage-reimbursement, calculate-mileage-reimbursement]
@@ -141,7 +141,24 @@ sources:
     supports: >-
       On the business mileage rate: "You may use this rate to reimburse an employee for business use of a personal
       vehicle".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 11). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 13). Every page
 # was read on 2026-12-23 with curl: flsenate.gov, leg.state.fl.us, laws.flrules.org (PDF through pdftotext),
 # myfloridacfo.com (the Reference Guide PDF through pdftotext; the form's XLSX strings), irs.gov and the eCFR versioner
 # API answered 200. The Reference Guide at the docs-sf/.../state-agencies/ path and at the Manuals page's .../agencies/
@@ -166,6 +183,9 @@ sources:
 # say whether cities are bound by the 44.5-cent rate: it says subsection (14)'s list doesn't name them while the
 # statute's definition of a public agency does, and sends readers to their employer. It quotes "rounded down" without
 # saying to what. It doesn't say whether a Florida agency runs an accountable plan.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 12 to 13 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it. The state's own figures were not re-checked: only the IRS sentence changed.
 citations:
   - claim: 'Florida public travel in a privately owned vehicle: a mileage allowance of 44.5 cents a mile under section 112.061(7)(d)1.a., or the common carrier fare if the agency head finds it more economical; the rate is in the statute, not tied to the IRS rate; the only 2026 change to the section (ch. 2026-13) repealed an unrelated paragraph.'
     topic: money
@@ -197,11 +217,11 @@ citations:
     sources: [6]  # single source
     recheck: 2027-12-23
     checked: 2026-12-23 by content-editor
-  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) when both the driving and the payment are on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B); 44.5 cents is below both; as of December 23, 2026 no 2027 IRS rate announced.'
+  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) when both the driving and the payment are on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B); 44.5 cents is below both'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-23
+    period: tax year 2026, two halves
     sources: [7, 8, 9, 10, 11]
-    recheck: 2026-12-24 on publish day; correction when the IRS publishes the 2027 rate (with irs-mileage-rates, gsa-mileage-rate, texas- and washington-mileage-reimbursement)
+    recheck: no change expected (past period)
     checked: 2026-12-23 by content-editor
   - claim: 'Example (fictional): state employee, official headquarters Tallahassee, October 2026: 52 + 104 + 58 + 140 = 354 miles; at 44.5 cents $23.14 + $46.28 + $25.81 + $62.30 = $157.53; the same miles at the IRS 76-cent rate = $269.04, $111.51 more.'
     topic: money
@@ -215,6 +235,12 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/logbook.dart (TripRoute: from, to, purpose, vehicleId, roundTrip), l10n/roulekm_localizations_en.dart (proPdf, proCsv); no custom-rate setting in lib/']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-23 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [12, 13]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **For travel on public business in your own car, Florida law sets a mileage allowance of 44.5 cents a mile.** The rate
@@ -256,7 +282,8 @@ guidance put them, checked on December 23, 2026.
   this page if the Legislature changes the rate.
 
 That's well below the IRS business rate for 2026: 72.5 cents a mile, then 76 cents when both the driving and the
-payment are on or after July 1, 2026. On December 23, 2026, the IRS hadn't announced its 2027 rates. All the IRS rates,
+payment are on or after July 1, 2026. For driving from January 1, 2027, it is 76.5 cents a mile (Notice 2027-2,
+checked on December 31, 2026). All the IRS rates,
 by date, are on our page of [IRS mileage rates](/en/guides/irs-mileage-rates/).
 
 ## Which miles a state employee can claim

@@ -4,7 +4,7 @@ description: 'New York enforces the mileage reimbursement an employer agreed to 
 translation: new-york-mileage-reimbursement
 type: guide
 published: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-31
 factCheck: DAPP-678
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, and totals them at the IRS rate for each trip's date."
 related: [calculate-mileage-reimbursement, california-mileage-reimbursement, commuting-vs-business-miles]
@@ -155,7 +155,24 @@ sources:
     supports: >-
       "Business Expenses. An employee is entitled to be reimbursed by his or her employer for all expenses or losses
       incurred in the direct consequence of the discharge of the employee's work duties. Labor Code Section 2802"
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 14). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 16). Every page
 # was read on 2026-12-19 with curl: nysenate.gov, dol.ny.gov, forms.labor.ny.gov (pdftotext), bsc.ogs.ny.gov, irs.gov,
 # dir.ca.gov and the eCFR versioner API answered 200. Not readable on 2026-12-19: every osc.ny.gov page tried (403, a Cloudflare
 # challenge): the mileage page, the Guide to Financial Operations XIII.4.C, Travel Advisory No. 13, the Travel Manual
@@ -174,6 +191,9 @@ sources:
 # Wording limits kept: no source read says New York requires reimbursement without an agreement, or that it doesn't in
 # every case; the guide says what 198-c and DOL say, and that we found no New York rule requiring one. No source read
 # says how many New York employers use the IRS rate, so the guide doesn't say it.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 15 to 16 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it.
 citations:
   - claim: 'New York Labor Law section 198-c: an employer that is party to an agreement to pay benefits or wage supplements and doesn''t pay them within 30 days after payment is required is guilty of a misdemeanor; benefits or wage supplements include reimbursement for expenses.'
     topic: law
@@ -217,11 +237,11 @@ citations:
     sources: [12, 1, 2]
     recheck: 2027-03-01 (Pub 463, 2026 edition)
     checked: 2026-12-19 by content-editor
-  - claim: 'An employer may use the IRS business rate to reimburse business use of a personal vehicle (Pub 15-B). 2026 IRS business rate: 72.5 cents a mile for driving before July 1, 2026; 76 cents for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026. As of December 19, 2026 the IRS had not announced a 2027 rate.'
+  - claim: 'An employer may use the IRS business rate to reimburse business use of a personal vehicle (Pub 15-B). 2026 IRS business rate: 72.5 cents a mile for driving before July 1, 2026; 76 cents for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026.'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-19
+    period: tax year 2026, two halves
     sources: [11, 7, 8, 9, 10]
-    recheck: 2026-12-20 on publish day; correction once the IRS publishes the 2027 rate (with irs-mileage-rates)
+    recheck: no change expected (past period)
     checked: 2026-12-19 by content-editor
   - claim: 'New York State''s own mileage rates for travel on State business are published by the State Comptroller in Travel Advisory No. 13, which the Comptroller updated on September 10, 2026 (as the Office of General Services'' Business Services Center reports); the guide doesn''t quote the rate.'
     topic: money
@@ -253,6 +273,12 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/logbook.dart (TripRoute: from, to, purpose, distance, vehicleId, roundTrip; counted = distance x 2), l10n/roulekm_localizations_en.dart (proPdf, proCsv)']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-19 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [15, 16]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **New York law makes an employer pay a mileage reimbursement it agreed to pay. We found no New York rule that
@@ -309,8 +335,8 @@ far you live. Where it draws the line, case by case, is in our guide to
 - **A private employer** pays the rate its policy or your agreement sets. The IRS's Publication 15-B says an employer
   may use the IRS business rate to reimburse an employee for business use of a personal vehicle. That rate is 72.5
   cents a mile for 2026 (Notice 2026-10), then 76 cents (Announcement 2026-11), which applies only when **both the
-  driving and the payment are on or after July 1, 2026**: June miles paid in July stay at 72.5 cents. As of December 19,
-  2026, the IRS hasn't announced a rate for 2027. Every rate and date is on our page of
+  driving and the payment are on or after July 1, 2026**: June miles paid in July stay at 72.5 cents. For driving from
+  January 1, 2027, the IRS business rate is 76.5 cents a mile (Notice 2027-2, checked on December 31, 2026). Every rate and date is on our page of
   [IRS mileage rates for 2026](/en/guides/irs-mileage-rates/).
 - **New York State** publishes its own mileage rates for travel on State business in the State Comptroller's Travel
   Advisory No. 13. The Office of General Services reports that the Comptroller updated it on September 10, 2026. This
