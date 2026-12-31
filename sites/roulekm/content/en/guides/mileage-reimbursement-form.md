@@ -4,7 +4,7 @@ description: 'Your employer sets the form; the IRS sets what it must show. The c
 translation: mileage-reimbursement-form
 type: guide
 published: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-31
 factCheck: DAPP-451
 download: "Roulekm logs each business trip with its date, from, to, purpose and miles, ready to copy onto your form."
 related: [is-mileage-reimbursement-taxable, irs-mileage-log-requirements, mileage-tax-deduction]
@@ -166,7 +166,24 @@ sources:
       and a "Voucher number", and its expenditures table has the columns Date, Code (A - Local Travel), From, To, Number
       of miles, Mileage, Fare or toll, Add persons, Tips and miscellaneous; "Amount claimed (Total of columns (f), (g) and
       (i).)"; an approval line and the claimant's certification that "this claim is true and correct".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 11). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 13). Every page
 # was read with curl on 2026-11-24 (irs.gov, ecfr.gov through its versioner API, gsa.gov and the OF 1164 PDF all
 # answered 200).
 # Independence: 1 (Pub 463, for employees) and 6 (Pub 15, for employers) are separate IRS publications; 2, 3 and 4 are
@@ -175,6 +192,9 @@ sources:
 # Single-source claims (no second independent official page found): the receipts exception under $75 and the
 # "expense account statement" as a timely record, keeping copies (Pub 463 only); parking at work as commuting (Pub 463
 # only); the OF 1164 layout (the form itself).
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). 12 and 13 are new, read with curl on 2026-12-31 (irs.gov answered 200; the notice
+# with pdftotext); the sentence saying 2027 wasn't out now gives the 2027 business rate. The Roulekm claim's wording (not on the page) now says its two rates are 2026's.
 citations:
   - claim: 'The IRS does not prescribe a mileage reimbursement form for employees: the regulation accepts an account book, diary, log, statement of expense, trip sheet or similar record; Pub 463 says the employer should tell the employee the method and the records to provide; its sample log (Table 5-2) is marked "not an official Internal Revenue form".'
     topic: tax
@@ -224,11 +244,11 @@ citations:
     sources: [5, 7]
     recheck: 2027-01-31
     checked: 2026-11-24 by content-editor
-  - claim: 'IRS business rate for 2026: 72.5 cents a mile for trips before July 1, 2026 (or allowances paid before that date); 76 cents for trips on or after July 1, 2026 reimbursed on or after that date. No 2027 rate published on 2026-11-24.'
+  - claim: 'IRS business rate for 2026: 72.5 cents a mile for trips before July 1, 2026 (or allowances paid before that date); 76 cents for trips on or after July 1, 2026 reimbursed on or after that date.'
     topic: tax
     period: tax year 2026 (two halves)
     sources: [9, 8, 10]
-    recheck: 2026-11-25 on publish day, then 2026-12-15 (the 2027 rate notice)
+    recheck: no change expected (past year)
     checked: 2026-11-24 by content-editor
   - claim: 'Example: 140 business miles in October 2026 at the IRS rate of 76 cents = $106.40; at an employer rate of 65 cents = $91.00. A form with October 1 as its first trip, handed in by November 30, 2026, is within 60 days for every trip. Example of the official method, fictional figures.'
     topic: money
@@ -254,12 +274,18 @@ citations:
     sources: [8]
     recheck: 2027-03-01
     checked: 2026-11-24 by content-editor
-  - claim: 'Roulekm logs each trip with its date, from, to, business purpose and distance (a round trip counted both ways), applies the IRS business rate by trip date (72.5 cents before July 1, 2026, 76 cents from then on); Roulekm Pro exports the year''s log per vehicle as a PDF, trip by trip with a total for each month, or as a CSV of the year''s trips with no amount column; it does not fill in an employer''s form or send anything to an employer.'
+  - claim: 'Roulekm logs each trip with its date, from, to, business purpose and distance (a round trip counted both ways), applies the IRS business rate by trip date (for 2026: 72.5 cents before July 1, 76 cents from July 1); Roulekm Pro exports the year''s log per vehicle as a PDF, trip by trip with a total for each month, or as a CSV of the year''s trips with no amount column; it does not fill in an employer''s form or send anything to an employer.'
     topic: other
     period: tax year 2026
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates 2026: 725 from 2026-01-01, 760 from 2026-07-01), lib/src/data/logbook.dart (TripRoute.counted doubles a round trip), lib/src/year/year_pdf.dart (one PDF per vehicle, months with a month total, year total and calculation), lib/src/year/year_csv.dart (date, from, to, purpose, distance, unit, vehicle, rate system, odometer; no amount), lib/src/year/year_screen.dart (Pro tag on both exports) and lib/l10n/app_en.arb (proPdf, proCsv, pdfNote, tripPurpose) at main 5ecf7b5']
-    recheck: the 2027 rate line
+    recheck: the 2027 rate line (DAPP-809)
     checked: 2026-11-24 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [12, 13]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **There's no single official mileage reimbursement form: your employer sets its own.** What the IRS sets is what the
@@ -321,7 +347,8 @@ goes on your form.
 **The IRS business rate for 2026** depends on the date: **72.5 cents a mile** for trips before July 1, 2026 (Notice
 2026-10), and **76 cents a mile** for trips on or after July 1, 2026 reimbursed on or after that date (Announcement
 2026-11). A form that covers trips on both sides of July 1 therefore has two IRS rates. These are the rates the IRS
-published, checked on November 24, 2026; the 2027 rate wasn't out yet. The
+published, checked on November 24, 2026. For trips from January 1, 2027, the IRS business rate is 76.5 cents a mile
+(Notice 2027-2, checked on December 31, 2026). The
 [current IRS mileage rate](/en/guides/irs-mileage-rates/), and which date decides it, is on our rates page.
 
 **Example, a month on one form** (fictional figures, to show the method). An employee with a regular office drives

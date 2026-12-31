@@ -4,7 +4,7 @@ description: 'How to calculate mileage for taxes on a 2026 return: business mile
 translation: mileage-tax-deduction
 type: guide
 published: 2026-11-20
-updated: 2026-12-16
+updated: 2026-12-31
 factCheck: DAPP-394
 download: "Roulekm applies the IRS business rate to each trip by its date and keeps the year's total."
 related: [irs-mileage-log-requirements, self-employed-mileage-claim]
@@ -235,7 +235,24 @@ sources:
     read: 2026-12-16
     supports: >-
       Releases IR-2026-131 (Nov. 4) to IR-2026-151 (Dec. 11, 2026); none announces standard mileage rates for 2027.
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 15). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 17). Every page
 # was read with curl on 2026-11-19 (irs.gov and govinfo.gov answered 200); the 2026 Schedule C PDF was read with
 # pdftotext. Independence: 1 (Pub 463), 2 (Topic 510) and 11 (Pub 334) are IRS guidance pages written separately; the
 # legal and primary texts behind them are 3 (Notice 2026-10), 4 (Announcement 2026-11), 7 (the public law) and 12 (Rev.
@@ -257,6 +274,11 @@ sources:
 # first-year rule). The claims below marked "DAPP-646" carry that issue's check; the rest keep DAPP-394's.
 # Single-source claims added: line 16b is new for 2026 (14, with the 2026 form 10 showing the line); the example's
 # arithmetic follows 14 alone (3 and 4 give the rates).
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). 16 and 17 are new, read with curl on 2026-12-31 (irs.gov answered 200; the notice
+# with pdftotext); the sentence saying 2027 wasn't out now gives the 2027 business rate. Source 15 (the December news-release list) is no longer cited: it
+# only showed the 2027 rate wasn't out; the announcement date of the 2026 rate went with that sentence.
+# The Roulekm sentence now says its two rates are 2026's (the app has no 2027 rate until DAPP-809).
 citations:
   - claim: 'How to calculate mileage for taxes on a 2026 return at the standard rate: business miles driven January 1 to June 30, 2026 times 72.5 cents, business miles driven July 1 to December 31, 2026 times 76 cents, plus business parking fees and tolls; for the self-employed the total goes on Schedule C (Form 1040), line 9; commuting miles are not business miles, and parking at your place of work is a commuting expense; with the standard rate, actual costs (gas, repairs, insurance, depreciation) are not added.'
     topic: tax
@@ -330,11 +352,11 @@ citations:
     sources: [1, 2, 12, 11, 6]
     recheck: 2027-03-01
     checked: 2026-11-19 by content-editor
-  - claim: '2026 business standard mileage rate: 72.5 cents per mile for miles driven from Jan. 1 to June 30, 2026 (Notice 2026-10) and 76 cents per mile from July 1, 2026 (Announcement 2026-11); 2025: 70 cents; no 2027 rate published on 2026-12-16 (no 2027 row on the Standard mileage rates page; no IRS news release on it up to IR-2026-151 of Dec. 11, 2026); the 2026 rate was announced on Dec. 29, 2025.'
+  - claim: '2026 business standard mileage rate: 72.5 cents per mile for miles driven from Jan. 1 to June 30, 2026 (Notice 2026-10) and 76 cents per mile from July 1, 2026 (Announcement 2026-11); 2025: 70 cents.'
     topic: tax
     period: tax year 2026 (two halves); 2025
-    sources: [3, 4, 5, 14, 15, 6, 2]
-    recheck: on the day the update goes live, then 2026-12-31 (the 2027 rate notice)
+    sources: [3, 4, 5, 14, 6, 2]
+    recheck: no change expected (past years)
     checked: 2026-12-16 by content-editor (DAPP-646; first checked 2026-11-19 for DAPP-394)
   - claim: 'Separate IRS rates exist for medical, charitable and (for certain moves, such as active-duty military) moving miles; they are different deductions.'
     topic: tax
@@ -354,12 +376,18 @@ citations:
     sources: [2, 10]
     recheck: 2027-03-01
     checked: 2026-11-19 by content-editor
-  - claim: 'Roulekm applies the IRS business standard rate to each trip by its date (72.5 cents before July 1, 2026, 76 cents from then on) and keeps the year''s total; it does not record parking or tolls, work out actual expenses, or use the medical or charity rates.'
+  - claim: 'Roulekm applies the IRS business standard rate to each trip by its date (for 2026: 72.5 cents before July 1, 76 cents from July 1) and keeps the year''s total; it does not record parking or tolls, work out actual expenses, or use the medical or charity rates.'
     topic: other
     period: tax year 2026
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates 2026: 725 from 2026-01-01, 760 from 2026-07-01) and rates.dart (RateSystem.us: trips grouped by the rate in force on their date, one line for the year) at main a7bad70; no parking or toll field anywhere in apps/roulekm/lib']
-    recheck: the 2027 rate line
+    recheck: the 2027 rate line (DAPP-809)
     checked: 2026-12-16 by content-editor (DAPP-646; first checked 2026-11-19 at main 6eb6dd0)
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [16, 17]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **How to calculate mileage for taxes on a 2026 return**, at the IRS standard mileage rate: multiply your business
@@ -415,7 +443,7 @@ personal use, and whether there's evidence for the deduction and whether it's wr
 This example shows the method only. It doesn't say whether the standard rate or actual expenses fits a given car.
 
 If you use the standard rate, Roulekm (coming soon to iPhone and Android) applies the IRS business rate to each trip by
-its date, 72.5 cents before July 1, 2026 and 76 cents from then on, and keeps the year's total. It doesn't record
+its date (for 2026, 72.5 cents before July 1 and 76 cents from July 1 to December 31) and keeps the year's total. It doesn't record
 parking or tolls, work out actual expenses, or use the medical or charity rates.
 
 <!-- download -->
@@ -508,9 +536,8 @@ can't use it.
 | July 1 – Dec. 31, 2026 | 76 cents a mile | Announcement 2026-11 |
 
 These are the rates as the IRS published them, checked on December 16, 2026. The date of each trip decides its rate, as
-in the example above. For driving in 2025 the rate was 70 cents a mile. The IRS hadn't published the 2027 rate when we
-checked on December 16, 2026 (none of its news releases up to December 11 announced it, and the 2026 rate was announced
-on December 29, 2025): look for it on the IRS's Standard mileage rates page.
+in the example above. For driving in 2025 the rate was 70 cents a mile. For driving from January 1, 2027, it is 76.5
+cents a mile (Notice 2027-2, checked on December 31, 2026).
 
 The IRS also sets separate rates for medical, charitable and, for certain moves such as active-duty military ones,
 moving miles. Those are different deductions with their own rules, listed on the same IRS page. Our page on

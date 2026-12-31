@@ -4,7 +4,7 @@ description: 'What a US mileage log must show for the IRS: date, destination, bu
 translation: irs-mileage-log-requirements
 type: guide
 published: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-31
 factCheck: DAPP-249
 download: Roulekm keeps this log on your phone and applies the IRS rate to each vehicle.
 sources:
@@ -116,13 +116,33 @@ sources:
       second halves of the year, see IRS Announcement 2026-11." Conditions for the standard mileage rate; parking
       fees and tolls separately deductible; "The law requires that you substantiate your expenses by adequate
       records or by sufficient evidence to support your own statement."
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 8).
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 10).
 # Independence: source 2 (the regulation) and source 3 (the revenue ruling) are the legal texts behind source 1's
 # guidance, counted as second sources as the skill allows. Sources 5, 6 and 7 are all IRS: 6 (the notice's news
 # release) and 7 (the Bulletin text) are the primary announcements of each half-year rate; 5 is the IRS summary table.
 # Single-source claims (no second independent official page found): the four exceptions for reimbursed employees, the
 # recovery-period keeping rule and the minimal-personal-use rule (Pub 463 only). Every page was read with curl on
 # 2026-11-11 (irs.gov and ecfr.gov answered 200).
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). 9 and 10 are new, read with curl on 2026-12-31 (irs.gov answered 200; the notice
+# with pdftotext); the sentence saying 2027 wasn't out now gives the 2027 business rate.
 citations:
   - claim: 'For each business use of a car, the IRS asks for the date, the business destination, the business purpose and the miles, plus the total miles driven in the car for the year; for car expenses, also the cost of the car and improvements and the date it started being used for business.'
     topic: tax
@@ -182,7 +202,7 @@ citations:
     topic: tax
     period: tax year 2026 (two halves); 2025
     sources: [5, 6, 7, 8, 1]
-    recheck: 2026-11-12 on publish day, then 2026-12-31 (the 2027 rate notice)
+    recheck: no change expected (past years)
     checked: 2026-11-11 by content-editor
   - claim: 'Worked example: 1,700 miles x $0.725 = $1,232.50; 1,780 miles x $0.76 = $1,352.80; total $2,585.30; 3,480 / 12,620 = 27.6% business use (example of the official method, not a case).'
     topic: tax
@@ -202,6 +222,12 @@ citations:
     sources: [8, 1]
     recheck: 2027-03-01
     checked: 2026-11-11 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [9, 10]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 This is the **US federal (IRS) rule**. To deduct business driving, the IRS asks you to prove each business use of
@@ -351,7 +377,8 @@ If the standard mileage rate is used, the date also decides the rate, because 20
 In the example: 1,700 × $0.725 = $1,232.50, plus 1,780 × $0.76 = $1,352.80, which comes to **$2,585.30** for 2026 at
 the standard rate. Business-related parking fees and tolls can be deducted in addition to the standard rate; parking
 at your place of work is commuting. For comparison, the 2025 rate was 70 cents a mile. These are the 2026 rates as
-the IRS published them, checked on November 11, 2026; for driving in 2027, check the IRS standard mileage rates page.
+the IRS published them, checked on November 11, 2026. For driving from January 1, 2027, the business rate is 76.5
+cents a mile (Notice 2027-2, checked on December 31, 2026).
 Every 2026 IRS rate, with the medical, moving and charity rates, is in our table of the
 [IRS mileage rates for 2026](/en/guides/irs-mileage-rates/).
 
