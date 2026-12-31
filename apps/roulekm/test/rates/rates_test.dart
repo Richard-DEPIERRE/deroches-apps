@@ -79,9 +79,10 @@ void main() {
   });
 
   group('US, IRS', () {
-    test('each year: 67¢ (2024), 70¢ (2025)', () {
+    test('each year: 67¢ (2024), 70¢ (2025), 76.5¢ (2027, Notice 2027-2)', () {
       expect(_claim(RateSystem.us, 2024, [_miles(DateTime(2024, 3), 10000)]).cents, 670000);
       expect(_claim(RateSystem.us, 2025, [_miles(DateTime(2025, 12, 31), 1000)]).cents, 70000);
+      expect(_claim(RateSystem.us, 2027, [_miles(DateTime(2027, 1, 5), 1000)]).cents, 76500);
     });
 
     test('2026: 72.5¢ to 30 June, 76¢ from 1 July, by the date of the trip', () {
@@ -106,7 +107,7 @@ void main() {
     });
 
     test('unknown years are not available', () {
-      for (final year in [2023, 2027]) {
+      for (final year in [2023, 2028]) {
         expect(claim(RateSystem.us, period: year, trips: const []), isA<RatesNotAvailable>());
       }
     });
