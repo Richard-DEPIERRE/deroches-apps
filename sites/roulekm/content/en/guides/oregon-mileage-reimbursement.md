@@ -4,7 +4,7 @@ description: 'Oregon pays state travel in a personal car at the GSA rate: 72.5 c
 translation: oregon-mileage-reimbursement
 type: guide
 published: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-31
 factCheck: DAPP-730
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, so the miles for your travel claim are ready to add up."
 related: [washington-mileage-reimbursement, gsa-mileage-rate, calculate-mileage-reimbursement]
@@ -136,7 +136,42 @@ sources:
     supports: >-
       On the business mileage rate: "You may use this rate to reimburse an employee for business use of a personal
       vehicle".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 10). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+  - title: 'GSA Bulletin FTR 27-02, Calendar Year (CY) 2027 Privately Owned Vehicle (POV) Mileage Reimbursement Rates and Standard Mileage Rate for Moving Purposes (Relocation Allowances)'
+    publisher: U.S. General Services Administration, Office of Government-wide Policy (gsa.gov)
+    url: https://www.gsa.gov/policy-regulations/regulations/federal-travel-regulation/ftr-and-related-files/gsa-bulletin-ftr-2702
+    source_date: 2026-12-28 (page last updated 2026-12-30)
+    read: 2026-12-31
+    supports: >-
+      "the POV rate will be 76.5 cents per mile"; "the POA rate when a Government-furnished automobile is available and
+      authorized will be 22.5 cents per mile"; "applies to travel and relocation performed on or after January 1, 2027,
+      through December 31, 2027."
+  - title: 'Travel ("Recent Updates", read on 2026-12-31) and Statewide Travel Policy 40.10.00, Appendix A (re-read)'
+    publisher: Oregon Department of Administrative Services (oregon.gov)
+    url: https://www.oregon.gov/das/Financial/Acctng/Pages/Travel.aspx
+    source_date: no date on the page; the policy PDF created 2026-10-27
+    read: 2026-12-31
+    supports: >-
+      "Effective July 1, 2026, the General Service Administration (GSA) has updated mileage reimbursement rates for the
+      remainder of the year. Full GSA rates increased to $0.76 per mile. The reduced GSA rate increased to $0.235 per
+      mile." Appendix A: "January 1, 2026 – June 30, 2026 $0.725", "July 1, 2026 – December 31, 2026 $0.76"; no 2027 row.
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 14). Every page
 # was read on 2026-12-24 with curl: oregon.gov (DAS pages and the policy PDF through pdftotext; BOLI), gsa.gov, irs.gov
 # and the eCFR versioner API answered 200.
 # Not readable on 2026-12-24: www.oregonlegislature.gov and olis.oregonlegislature.gov (connection timed out, twice), so
@@ -154,12 +189,15 @@ sources:
 # officials, boards and authorized non-state individuals on official state business, and readers are sent to their
 # employer. It doesn't say Oregon follows the IRS's "both driving and payment" rule: DAS says the rate "in effect at
 # the time of travel", and the guide keeps that wording. It gives no DAS phone number or name.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 11 to 14 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it. 13 is GSA's 2027 bulletin, 14 DAS's travel page and policy as read today.
 citations:
-  - claim: 'Oregon state travel in a private vehicle: full GSA rate $0.725 a mile January 1 to June 30, 2026 and $0.76 July 1 to December 31, 2026; reduced GSA rate $0.205 then $0.235; 2025 $0.70 and $0.21; rate in effect at the time of travel; DAS lists no 2027 rate; rates updated when GSA updates its rates.'
+  - claim: 'Oregon state travel in a private vehicle: full GSA rate $0.725 a mile January 1 to June 30, 2026 and $0.76 July 1 to December 31, 2026; reduced GSA rate $0.205 then $0.235; 2025 $0.70 and $0.21; rate in effect at the time of travel; rates updated when GSA updates its rates.'
     topic: money
     period: calendar 2026, two halves (2025 for comparison), as listed on 2026-12-24
     sources: [1, 2, 3]
-    recheck: 2026-12-25 on publish day; correction once GSA publishes its 2027 POV rates and DAS updates Appendix A (with irs-mileage-rates, gsa-mileage-rate, texas- and washington-mileage-reimbursement)
+    recheck: when DAS publishes its 2027 rates (see the 2027 claim)
     checked: 2026-12-24 by content-editor
   - claim: 'When each tier applies: full rate if no state vehicle is available, if a private vehicle is the most cost-effective means, or for a documented medical accommodation a state vehicle can''t meet; reduced rate if a state vehicle was available and the most cost-effective means but the manager authorized the employee''s own vehicle (Appendix B example 1: agency may approve but must pay the lower rate).'
     topic: money
@@ -185,11 +223,11 @@ citations:
     sources: [5]  # single source
     recheck: 2027-12-24
     checked: 2026-12-24 by content-editor
-  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) when both the driving and the payment are on or after July 1, 2026; the same figures as Oregon''s full rate in 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B); as of December 24, 2026 no 2027 IRS rate announced.'
+  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) when both the driving and the payment are on or after July 1, 2026; the same figures as Oregon''s full rate in 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B)'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-24
+    period: tax year 2026, two halves
     sources: [6, 7, 8, 9, 10, 1]
-    recheck: 2026-12-25 on publish day; correction when the IRS publishes the 2027 rate
+    recheck: no change expected (past period)
     checked: 2026-12-24 by content-editor
   - claim: 'Example (fictional): state employee, central workplace Salem, commute 12 miles each way; Tue June 16 office-Albany-office 52 mi at 72.5 cents = $37.70; Thu June 25 home-Eugene-home 136 mi less 24 commute = 112 mi at 72.5 cents = $81.20; Wed July 8 office-Corvallis-office 72 mi at 76 cents = $54.72; Tue July 21 office-Portland-office 94 mi at the reduced 23.5 cents = $22.09 (at 76 cents it would be $71.44); total 330 mi, $195.71.'
     topic: money
@@ -203,6 +241,18 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/totals.dart (rate looked up by trip date), lib/src/data/logbook.dart (TripRoute: from, to, purpose, distance, vehicleId, roundTrip), l10n/roulekm_localizations_en.dart (proPdf, proCsv); no custom-rate or commute-deduction setting in lib/']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-24 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [11, 12]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
+  - claim: 'On December 31, 2026, DAS''s travel page and Appendix A ran to December 31, 2026 (no 2027 rate); GSA''s rates for travel on or after January 1, 2027: 76.5 cents a mile, 22.5 cents when a government-furnished automobile is available and authorized (Bulletin FTR 27-02); the 2027 IRS business rate is also 76.5 cents.'
+    topic: money
+    period: 2027 status as of 2026-12-31
+    sources: [14, 13, 11, 12]
+    recheck: 2027-01-15 (DAS's 2027 rates)
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **For travel on state business in your own car, the State of Oregon pays the GSA mileage rate: 72.5 cents a mile for
@@ -245,9 +295,10 @@ what to check for your own case. The rules are as the official pages put them, c
   rate its own policy uses.
 - **Volunteers.** The policy says volunteers can be reimbursed mileage of up to the GSA rate. Their travel expenses
   must be authorized in advance in writing, unless their approved duties already include travel.
-- **The 2027 rate isn't out yet.** On December 24, 2026, the policy's table ran to December 31, 2026, GSA's page gave
-  its rates for travel on or after July 1, 2026 with nothing for 2027, and the IRS hadn't announced its 2027 rates.
-  We'll update this page once GSA and DAS publish the new rates.
+- **The 2027 state rates aren't out yet.** On December 31, 2026, DAS's travel page and the policy's table still ran to
+  December 31, 2026. GSA's own rates for travel from January 1, 2027 are out: 76.5 cents a mile, or 22.5 cents when a
+  government car was authorized and available (Bulletin FTR 27-02); the IRS business rate for 2027 is also 76.5 cents
+  (Notice 2027-2). We'll update this page once DAS publishes the state's 2027 rates.
 
 ## Which miles a state employee can claim
 

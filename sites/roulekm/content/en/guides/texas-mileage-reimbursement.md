@@ -4,7 +4,7 @@ description: 'Texas pays state employees 72.5 cents a mile to June 30, 2026 and 
 translation: texas-mileage-reimbursement
 type: guide
 published: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 factCheck: DAPP-699
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, and totals them at the IRS rate for each trip's date."
 related: [calculate-mileage-reimbursement, new-york-mileage-reimbursement, california-mileage-reimbursement]
@@ -183,7 +183,32 @@ sources:
       fails, neglects or refuses to pay the amount or amounts necessary to provide such benefits or furnish such
       supplements within thirty days after such payments are required to be made, shall be guilty of a misdemeanor". "the
       term 'benefits or wage supplements' includes, but is not limited to, reimbursement for expenses".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 15). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+  - title: 'Textravel: Current Rates (read on 2026-12-31)'
+    publisher: Texas Comptroller of Public Accounts (fmx.cpa.texas.gov)
+    url: https://fmx.cpa.texas.gov/fmx/travel/textravel/rates/current.php
+    source_date: no date on the page; as shown on 2026-12-31
+    read: 2026-12-31
+    supports: >-
+      Employees and Key Officials alike: "Automobile Mileage 76.5 cents per mile (Jan. 1 – Dec. 31, 2027)". The 2026
+      automobile lines are no longer listed (source 1 keeps them as read on 2026-12-21).
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 18). Every page
 # was read on 2026-12-21 with curl: fmx.cpa.texas.gov, tcss.legis.texas.gov (the text the statutes.capitol.texas.gov
 # viewer loads), lbb.texas.gov (PDF, pdftotext), efte.twc.texas.gov, irs.gov, dir.ca.gov, nysenate.gov and the eCFR
 # versioner API answered 200.
@@ -202,12 +227,16 @@ sources:
 # Texas employers use the IRS rate. It doesn't give the Comptroller's or TWC's phone numbers. For cities, counties and
 # school districts it says only that Chapter 660's definition of a state agency is units of state government (plus TRS
 # and ERS), and sends readers to their employer.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 16 to 18 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it. 18 is the Comptroller's page as read today (its 2026 lines are gone;
+# source 1 keeps them as read on 2026-12-21), so two sentences now say the Comptroller "listed" the 2026 rates.
 citations:
-  - claim: 'Texas state travel, automobile mileage: 72.5 cents a mile for January 1 to June 30, 2026 and 76 cents for July 1 to December 31, 2026, for employees and key officials alike; the Comptroller''s page lists no 2027 mileage rate.'
+  - claim: 'Texas state travel, automobile mileage: 72.5 cents a mile for January 1 to June 30, 2026 and 76 cents for July 1 to December 31, 2026, for employees and key officials alike.'
     topic: money
     period: calendar 2026, two halves, as listed on 2026-12-21
     sources: [1, 5, 11]  # 1 the Comptroller's rates; 5 ties them to the IRS rate; 11 the IRS figures they match
-    recheck: 2026-12-22 on publish day; correction once the IRS publishes the 2027 rate and the Comptroller lists it (with irs-mileage-rates and gsa-mileage-rate)
+    recheck: no change expected (past period)
     checked: 2026-12-21 by content-editor
   - claim: 'The rate is tied to the IRS: the General Appropriations Act for 2026-27 (Art. IX, Sec. 5.03) says the mileage rate for a state employee''s personally owned or leased vehicle equals the maximum fixed mileage allowance in the IRS revenue rulings, as announced by the Comptroller; Gov. Code 660.042 caps a reimbursement at that rate times the miles.'
     topic: law
@@ -239,11 +268,11 @@ citations:
     sources: [8]  # single source
     recheck: 2027-12-21
     checked: 2026-12-21 by content-editor
-  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B); as of December 21, 2026 no 2027 rate announced.'
+  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B)'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-21
+    period: tax year 2026, two halves
     sources: [9, 10, 11, 12, 13]
-    recheck: 2026-12-22 on publish day; correction when the IRS publishes the 2027 rate
+    recheck: no change expected (past period)
     checked: 2026-12-21 by content-editor
   - claim: 'Federal tax: Notice 2026-10 says the 2026 business rate can''t be used to claim an itemized deduction for unreimbursed employee travel expenses, apart from exceptions (certain educators; deductions taken in figuring adjusted gross income remain allowable).'
     topic: tax
@@ -269,10 +298,22 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/logbook.dart (TripRoute: from, to, purpose, distance, vehicleId, roundTrip), l10n/roulekm_localizations_en.dart (proPdf, proCsv)']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-21 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [16, 17]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
+  - claim: 'Texas state travel, automobile mileage for January 1 to December 31, 2027: 76.5 cents a mile, for employees and key officials alike, the same figure as the 2027 IRS business rate.'
+    topic: money
+    period: calendar 2027, as listed on 2026-12-31
+    sources: [18, 16, 17]  # 18 the Comptroller's rate; 16 and 17 the IRS figure it matches
+    recheck: 2027-07-01 (the IRS changed its rate mid-year in 2026)
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **For travel on state business, Texas pays its employees up to 72.5 cents a mile for January 1 to June 30, 2026, and
-76 cents a mile for July 1 to December 31, 2026.** Those are the automobile mileage rates the Texas Comptroller lists
+76 cents a mile for July 1 to December 31, 2026.** Those are the automobile mileage rates the Texas Comptroller listed
 for state travel, for employees and key officials alike. They match the IRS business rates because the Legislature
 tied them together: the state's General Appropriations Act says the mileage rate for an employee's own or leased car
 equals the IRS's maximum mileage allowance, as announced by the Comptroller.
@@ -304,9 +345,9 @@ side, and what to check for your own case. The rules are as the official pages p
   funds, plus the Teacher and Employees Retirement Systems. It doesn't apply where a university pays from its own
   institutional funds (section 660.004). If you work for a city, county or school district, ask your employer which
   rate its own policy uses.
-- **The 2027 rate isn't out yet.** On December 21, 2026, the Comptroller's current rates page listed mileage only to
-  December 31, 2026, and the IRS hadn't announced its 2027 rates. Because the state rate follows the IRS's, we'll update
-  this page once both are published.
+- **The 2027 rate: 76.5 cents a mile.** On December 31, 2026, the Comptroller's current rates page listed automobile
+  mileage at 76.5 cents a mile for January 1 to December 31, 2027, for employees and key officials alike: the same
+  figure as the IRS business rate for 2027 (Notice 2027-2).
 
 All the IRS rates, by date, are on our page of [IRS mileage rates](/en/guides/irs-mileage-rates/). For federal
 civilian employees on official travel, see the [GSA mileage rate](/en/guides/gsa-mileage-rate/).
@@ -332,7 +373,7 @@ Calculator and a list of agency travel contacts; your agency's travel policy say
 
 So the claim needs two things per trip: the miles, point to point, and the date. Roulekm (coming soon to iPhone and
 Android) logs each work trip with its date, start, end, purpose and miles, per vehicle, and totals them at the IRS
-business rate for each trip's date, which for 2026 is the same 72.5 and 76 cents the Comptroller lists. Roulekm Pro
+business rate for each trip's date, which for 2026 is the same 72.5 and 76 cents the Comptroller listed. Roulekm Pro
 exports the year's log as a PDF or a CSV to keep with your vouchers or expense reports. It doesn't fill in the state's
 travel voucher or file anything, the start and end are what you type, and it uses the IRS rate only: if your agency
 or employer pays less, multiply the logged miles by its rate.

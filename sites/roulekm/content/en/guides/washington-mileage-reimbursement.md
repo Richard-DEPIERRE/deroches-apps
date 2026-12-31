@@ -4,7 +4,7 @@ description: 'Washington pays up to 72.5 cents a mile for state travel in a pers
 translation: washington-mileage-reimbursement
 type: guide
 published: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-31
 factCheck: DAPP-710
 download: "Roulekm logs each work trip with its date, places, purpose and miles, per vehicle, and totals them at the IRS rate for each trip's date."
 related: [texas-mileage-reimbursement, calculate-mileage-reimbursement, california-mileage-reimbursement]
@@ -153,7 +153,32 @@ sources:
     supports: >-
       On the business mileage rate: "You may use this rate to reimburse an employee for business use of a personal
       vehicle".
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 13). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+  - title: 'Per diem rate tables (read on 2026-12-31)'
+    publisher: Washington State Office of Financial Management (ofm.wa.gov)
+    url: https://ofm.wa.gov/accounting/travel/per-diem-rate-tables/
+    source_date: no date on the page; as shown on 2026-12-31
+    read: 2026-12-31
+    supports: >-
+      "Privately owned vehicle mileage rate": "The privately owned vehicle mileage reimbursement rate is $0.765 per mile,
+      as of January 1, 2027."
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 16). Every page
 # was read on 2026-12-22 with curl: ofm.wa.gov (pages, and the PDFs through pdftotext), lni.wa.gov, irs.gov and the
 # eCFR versioner API answered 200.
 # Not readable on 2026-12-22: app.leg.wa.gov and lawfilesext.leg.wa.gov (connection failed), so the RCW sections SAAM
@@ -171,12 +196,16 @@ sources:
 # employers use the IRS or the state rate. It doesn't give OFM's or L&I's phone numbers. For cities, counties and
 # school districts, it says only that SAAM's chapter covers state officers, employees and volunteers, and sends readers
 # to their employer.
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). Sources 14 to 16 are new, read with curl on 2026-12-31 (each answered 200; the
+# notice with pdftotext). The sentence saying the IRS's 2027 rate wasn't out now gives it. 16 is OFM's rate table as read today. It
+# no longer cites the IRS bulletin, so two sentences about the 2026 table now use the past tense.
 citations:
-  - claim: 'Washington state travel, privately owned vehicle mileage: $0.725 a mile effective January 1, 2026 and $0.76 a mile as of July 1, 2026; OFM lists no 2027 mileage rate.'
+  - claim: 'Washington state travel, privately owned vehicle mileage: $0.725 a mile effective January 1, 2026 and $0.76 a mile as of July 1, 2026'
     topic: money
     period: calendar 2026, two halves, as listed on 2026-12-22
     sources: [3, 1, 4, 2]
-    recheck: 2026-12-23 on publish day; correction once the IRS publishes the 2027 rate and OFM lists it (with irs-mileage-rates, gsa-mileage-rate and texas-mileage-reimbursement)
+    recheck: no change expected (past period)
     checked: 2026-12-22 by content-editor
   - claim: 'OFM''s rate table (SAAM 10.90.20) gives IRS Internal Revenue Bulletin 2026-29 as the source of the 76-cent rate; both 2026 state rates match the IRS business rates (72.5 and 76 cents).'
     topic: money
@@ -208,11 +237,11 @@ citations:
     sources: [8]  # single source
     recheck: 2027-12-22
     checked: 2026-12-22 by content-editor
-  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B); as of December 22, 2026 no 2027 rate announced.'
+  - claim: 'IRS 2026 business rate: 72.5 cents (Notice 2026-10), 76 cents (Announcement 2026-11) for an allowance paid on or after July 1, 2026 for driving on or after July 1, 2026; an employer may use it to reimburse business use of a personal vehicle (Pub 15-B)'
     topic: tax
-    period: tax year 2026, two halves; 2027 status as of 2026-12-22
+    period: tax year 2026, two halves
     sources: [9, 10, 11, 12, 13]
-    recheck: 2026-12-23 on publish day; correction when the IRS publishes the 2027 rate
+    recheck: no change expected (past period)
     checked: 2026-12-22 by content-editor
   - claim: 'Federal tax: Notice 2026-10 says the 2026 business rate can''t be used to claim an itemized deduction for unreimbursed employee travel expenses, apart from exceptions (certain educators; deductions taken in figuring adjusted gross income remain allowable); L&I''s page says unreimbursed expenses may be tax deductible and to contact a tax adviser.'
     topic: tax
@@ -232,12 +261,24 @@ citations:
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/data/logbook.dart (TripRoute: from, to, purpose, vehicleId, roundTrip), l10n/roulekm_localizations_en.dart (proPdf, proCsv)']
     recheck: when irsRates changes (2027 line)
     checked: 2026-12-22 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [14, 15]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
+  - claim: 'Washington state travel, privately owned vehicle mileage: $0.765 a mile as of January 1, 2027, the same figure as the 2027 IRS business rate.'
+    topic: money
+    period: from 2027-01-01, as listed on 2026-12-31
+    sources: [16, 14, 15]  # 16 OFM's rate; 14 and 15 the IRS figure it matches
+    recheck: 2027-07-01 (the IRS changed its rate mid-year in 2026)
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **For travel on state business in your own car, Washington pays up to 72.5 cents a mile for January 1 to June 30,
 2026, and 76 cents a mile from July 1, 2026.** Those are the privately owned vehicle (POV) mileage rates set by the
 state's Office of Financial Management (OFM) for state officials and employees on official state business. Both match
-the IRS business rates for the same periods, and OFM's rate table gives the IRS bulletin that announced the 76-cent rate as its source.
+the IRS business rates for the same periods, and OFM's rate table gave the IRS bulletin that announced the 76-cent rate as its source.
 
 **If you work for a private employer in Washington, the rate is the one your employer's policy or your agreement
 sets.** The Department of Labor & Industries (L&I) says paying employees beyond their hours worked is generally not
@@ -264,8 +305,8 @@ side, and what to check for your own case. The rules are as the official pages p
 - **Who it's for.** SAAM's travel chapter applies to state officers, employees and volunteers in the executive,
   legislative and judicial branches, unless a law provides otherwise (section 10.10.05). If you work for a city, county
   or school district, ask your employer which rate its own policy uses.
-- **The 2027 rate isn't out yet.** On December 22, 2026, OFM's rate tables gave the 76-cent rate "as of July 1, 2026"
-  and nothing for 2027, and the IRS hadn't announced its 2027 rates. We'll update this page once both are published.
+- **The 2027 rate: 76.5 cents a mile.** On December 31, 2026, OFM's rate tables gave a privately owned vehicle rate of
+  $0.765 a mile "as of January 1, 2027": the same figure as the IRS business rate for 2027 (Notice 2027-2).
 
 All the IRS rates, by date, are on our page of [IRS mileage rates](/en/guides/irs-mileage-rates/). For federal
 civilian employees on official travel, see the [GSA mileage rate](/en/guides/gsa-mileage-rate/).
@@ -300,7 +341,7 @@ you ride in one car, each says so on the voucher (10.80). Your agency's travel p
 
 So the claim needs two things per trip: the miles and the date. Roulekm (coming soon to iPhone and Android) logs each
 work trip with its date, start, end, purpose and miles, per vehicle, and totals them at the IRS business rate for each
-trip's date, which for 2026 is the same 72.5 and 76 cents OFM lists. Roulekm Pro exports the year's log as a PDF or a
+trip's date, which for 2026 is the same 72.5 and 76 cents OFM listed. Roulekm Pro exports the year's log as a PDF or a
 CSV to keep with your travel vouchers or expense reports. It doesn't fill in the state's voucher or file anything, the
 start and end are what you type, and it uses the IRS rate only: if your agency or employer pays less, multiply the
 logged miles by its rate.
