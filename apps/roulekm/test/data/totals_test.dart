@@ -109,7 +109,8 @@ void ruleTests() {
       const civic = VehicleRecord(id: 'u', name: 'Civic', rates: RateSystem.us, type: VehicleType.car);
       expect(rule(civic, [], DateTime(2026, 3, 1)).rateMilli, 725);
       expect(rule(civic, [], nov).rateMilli, 760);
-      expect(rule(civic, [], DateTime(2027, 2, 1)).rateMilli, 725);
+      expect(rule(civic, [], DateTime(2027, 2, 1)).rateMilli, 765);
+      expect(rule(civic, [], DateTime(2028, 2, 1)).rateMilli, 765);
     },
   );
 
@@ -119,7 +120,9 @@ void ruleTests() {
     final uk = ratesFor(RateSystem.uk, DateTime(2026, 4, 5))!;
     expect((uk.period, uk.year, uk.source), (2025, 2025, hmrcSource));
     final us = ratesFor(RateSystem.us, DateTime(2027, 1, 2))!;
-    expect((us.period, us.year, us.source), (2027, 2026, irsSource));
+    expect((us.period, us.year, us.source), (2027, 2027, irsSource));
+    final next = ratesFor(RateSystem.us, DateTime(2028, 1, 2))!;
+    expect((next.period, next.year, next.source), (2028, 2027, irsSource));
     expect(ratesFor(RateSystem.us, DateTime(2023, 6, 1)), isNull);
   });
 }

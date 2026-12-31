@@ -40,13 +40,16 @@ class IrsRate {
   final int ratePerMileMilli;
 }
 
-/// Its table holds every period below: Notice 2024-08 (67¢), Notice 2025-5 (70¢), Notice 2026-10 (72.5¢) and
-/// Announcement 2026-11 (76¢ from 1 July 2026). 2027 isn't published yet (DAPP-137 rechecks from 2026-12-15).
+/// Its table holds every period below to 2026: Notice 2024-08 (67¢), Notice 2025-5 (70¢), Notice 2026-10 (72.5¢) and
+/// Announcement 2026-11 (76¢ from 1 July 2026). 2027 comes from Notice 2027-2
+/// (https://www.irs.gov/pub/irs-drop/n-27-02.pdf, read 2026-12-31): "76.5 cents per mile for all miles of business use"
+/// for costs "incurred on or after January 1, 2027" (IR-2026-155, Dec. 28, 2026). On 2026-12-31 the page had no 2027
+/// row yet ("Page Last Reviewed or Updated: 28-Jul-2026").
 const irsSource = BaremeSource(
   title: 'Standard mileage rates (IRS)',
   url: 'https://www.irs.gov/tax-professionals/standard-mileage-rates',
   publishedOn: '2026-07-28',
-  readOn: '2026-11-05',
+  readOn: '2026-12-31',
 );
 
 /// By calendar year; a year may change rate mid-year, as 2026 did.
@@ -54,4 +57,5 @@ const irsRates = {
   2024: [IrsRate('2024-01-01', 670)],
   2025: [IrsRate('2025-01-01', 700)],
   2026: [IrsRate('2026-01-01', 725), IrsRate('2026-07-01', 760)],
+  2027: [IrsRate('2027-01-01', 765)],
 };

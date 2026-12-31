@@ -25,7 +25,7 @@ final _copy = {
        'Travel — mileage and fuel rates and allowances (HMRC) · gov.uk, lu le 5\u00a0nov.\u00a02026', _hmrc),
       ('Taux kilométrique standard IRS 2026',
        'Usage professionnel d’une voiture, d’un van, d’un pick-up ou d’une camionnette, électrique ou non : un taux par mile, qui peut changer en cours d’année.',
-       'Standard mileage rates (IRS) · irs.gov, lu le 5\u00a0nov.\u00a02026', _irs),
+       'Standard mileage rates (IRS) · irs.gov, lu le 31\u00a0déc.\u00a02026', _irs),
     ],
     nextYear: 'Le barème des trajets de 2026 paraît début 2027. D’ici là, Roulekm applique le dernier publié, puis recalcule vos totaux quand le nouveau sort.',
     footer: 'Roulekm n’est pas un service de l’administration. Ces montants aident à préparer votre déclaration ; ils ne sont pas un conseil fiscal.',
@@ -43,7 +43,7 @@ final _copy = {
        'Travel — mileage and fuel rates and allowances (HMRC) · gov.uk, read 5\u00a0Nov\u00a02026', _hmrc),
       ('IRS standard mileage rate, 2026',
        'Business use of a car, van, pickup or panel truck, electric or not: one rate per mile, which can change during the year.',
-       'Standard mileage rates (IRS) · irs.gov, read Nov\u00a05,\u00a02026', _irs),
+       'Standard mileage rates (IRS) · irs.gov, read Dec\u00a031,\u00a02026', _irs),
     ],
     nextYear: 'The barème for 2026 trips comes out early in 2027. Until then, Roulekm uses the latest one published, then works out your totals again when the new one is out.',
     footer: 'Roulekm is not affiliated with any tax authority. These amounts help you prepare your return; they are not tax advice.',
@@ -75,6 +75,8 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.widgetWithText(AppBar, t.title), findsOneWidget);
+      // Before scrolling: the list builds lazily, so the first card may be gone by the last.
+      expect(find.byIcon(Icons.open_in_new), findsNWidgets(3));
       for (final (name, covers, link, url) in t.cards) {
         expect(find.text(name), findsOneWidget);
         expect(find.text(covers), findsOneWidget);
@@ -83,7 +85,6 @@ void main() {
         await tester.tap(find.text(link));
         expect(opened.last, Uri.parse(url));
       }
-      expect(find.byIcon(Icons.open_in_new), findsNWidgets(3));
       await tester.scrollUntilVisible(find.text(t.nextYear), 100);
       await tester.scrollUntilVisible(find.text(t.footer), 100);
     });
