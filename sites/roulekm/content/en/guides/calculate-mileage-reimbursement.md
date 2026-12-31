@@ -4,7 +4,7 @@ description: 'Mileage reimbursement is business miles times your employer''s rat
 translation: calculate-mileage-reimbursement
 type: guide
 published: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-31
 factCheck: DAPP-527
 download: "Roulekm logs each business trip with its date, places, purpose and miles, and applies the 2026 IRS rate by trip date."
 related: [irs-mileage-rates, irs-mileage-log-requirements, is-mileage-reimbursement-taxable]
@@ -146,7 +146,24 @@ sources:
       FAQ 4.2: "As provided in CalHR Manual Section 2202, when an employee is required to report to an alternate work
       location, the employee may be reimbursed for the number of miles driven in excess of their normal commute to
       work." (The State of California's own policy for its employees.)
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 12). Every page
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 14). Every page
 # was read with curl on 2026-12-01: irs.gov, dol.gov, dir.ca.gov and calhr.ca.gov answered 200; ecfr.gov through its
 # versioner API (its web page answers a captcha). Not readable on 2026-12-01: leginfo.legislature.ca.gov (403), so the
 # California rule cites the Labor Commissioner's page (11), not the Labor Code page itself. The DOL's "Wages and the
@@ -157,6 +174,10 @@ sources:
 # employers); 7 is the ruling behind Pub 463's commuting rules. 9 (DOL's enforcement handbook) and 10 (the regulation)
 # are two DOL texts, the handbook applying the regulation's rule to cars. 11 and 12 are two different California bodies
 # (the Labor Commissioner on the law; CalHR on the State's own pay policy as an employer).
+# DAPP-807 (2026-12-31), a correction, not a new guide: the IRS published its 2027 rate (Notice 2027-2,
+# IR-2026-155, December 28, 2026). 13 and 14 are new, read with curl on 2026-12-31 (irs.gov answered 200; the notice
+# with pdftotext); the sentence saying 2027 wasn't out now gives the 2027 business rate. The claim that 2027 wasn't announced is replaced by the 2027 claim at the end.
+# The Roulekm sentence now says its two rates are 2026's (the app has no 2027 rate until DAPP-809).
 citations:
   - claim: 'Mileage reimbursement = business miles x the rate per mile the employer''s policy sets; federal tax rules let an employer pay a mileage allowance at the IRS standard mileage rate, a flat rate or a stated schedule (fixed periodic, cents per mile, variable); an employer may use the IRS rate to reimburse business use of a personal vehicle; the employer should say the method and the records it needs.'
     topic: money
@@ -168,13 +189,7 @@ citations:
     topic: tax
     period: tax year 2026, two halves
     sources: [1, 2, 3]
-    recheck: 2026-12-02 on publish day, then when the IRS announces the 2027 rate (DAPP-137 rechecks from 2026-12-15)
-    checked: 2026-12-01 by content-editor
-  - claim: 'As of December 1, 2026, the IRS had not announced a standard mileage rate for 2027.'
-    topic: tax
-    period: tax year 2027 (status as of 2026-12-01)
-    sources: [3, 4]
-    recheck: 2026-12-02 on publish day; correction once the IRS publishes the 2027 rate
+    recheck: no change expected (past year)
     checked: 2026-12-01 by content-editor
   - claim: 'Business miles include driving between workplaces, to clients or customers, to a business meeting away from the regular workplace, and from home to a temporary workplace when you have one or more regular places of work; commuting between home and the regular workplace is personal, however far and even if you work on the way; a work location is generally temporary when the work there is realistically expected to last, and does last, one year or less.'
     topic: tax
@@ -240,8 +255,14 @@ citations:
     topic: other
     period: app code on main, 2026-12-01
     sources: ['apps/roulekm/lib/src/rates/uk_us_rates.dart (irsRates: 2026-01-01 725, 2026-07-01 760), lib/src/rates/rates.dart (RateSystem.us: trips grouped by the rate in force on each trip date), lib/src/data/logbook.dart (Route: purpose, roundTrip, counted = distance x 2), lib/src/data/totals.dart (vehicleTotals, yearTotals), lib/src/pro.dart (proPdf, proCsv)']
-    recheck: when irsRates changes (2027 line)
+    recheck: when irsRates gets its 2027 line (DAPP-809)
     checked: 2026-12-01 by content-editor
+  - claim: 'For 2027, the IRS business standard mileage rate is 76.5 cents a mile, for deductible transportation expenses paid or incurred (the driving) on or after January 1, 2027.'
+    topic: tax
+    period: tax year 2027
+    sources: [13, 14]  # both IRS: the notice and the release announcing it; no other publisher sets the rate
+    recheck: 2027-07-01 (the IRS changed the rate mid-year in 2026), then 2027-12-15 for 2028
+    checked: 2026-12-31 by content-editor (DAPP-807)
 ---
 
 **Mileage reimbursement = your business miles × the rate per mile your employer pays.** Your employer's written policy
@@ -252,7 +273,8 @@ example, 120 business miles driven in September 2026 and reimbursed in October a
 
 So the calculation has three parts: the right miles, measured properly, at the right rate. Each is below, then a
 worked example across July 1, 2026, with a commute deduction and an employer's own rate for comparison. The IRS rates
-here are as the IRS published them, checked on December 1, 2026; the IRS hadn't announced a rate for 2027 yet.
+here are as the IRS published them, checked on December 1, 2026. For driving from January 1, 2027, the IRS business
+rate is 76.5 cents a mile (Notice 2027-2, checked on December 31, 2026).
 
 ## Step 1: count only business miles
 
@@ -378,7 +400,7 @@ be commuting under the IRS line.
 
 If you'd rather keep the trips on your phone, Roulekm (coming soon to iPhone and Android) logs each business trip with
 its date, from, to, purpose and miles (a round trip counts both ways) and applies the IRS business rate by trip date:
-72.5 cents before July 1, 2026 and 76 cents from then on, with totals per vehicle. Roulekm Pro exports the log as a PDF
+for 2026, 72.5 cents before July 1 and 76 cents from July 1 to December 31, with totals per vehicle. Roulekm Pro exports the log as a PDF
 or a CSV. It applies the IRS rate, which may not be your employer's, doesn't take off a commute for you, and sends
 nothing to your employer.
 
@@ -404,8 +426,8 @@ Putting the trips on paper for your employer, line by line, is covered in our gu
 - **Your employer's written policy**: its rate per mile, whether it takes off the commute on trips from home, what you
   hand in and by when. Publication 463 says your employer should tell you the method it uses and the records you must
   provide.
-- **The IRS rate for your trips' dates**, on the IRS's Standard mileage rates page, and the 2027 rate there once it's
-  published.
+- **The IRS rate for your trips' dates**: for 2027, in Notice 2027-2 on irs.gov; for earlier years, on the IRS's
+  Standard mileage rates page.
 - **Whether your employer has to reimburse you**: your state's labor department, or the Department of Labor's Wage and
   Hour Division.
 - **How your reimbursement is taxed**: your W-2, and a tax professional for your own return.
