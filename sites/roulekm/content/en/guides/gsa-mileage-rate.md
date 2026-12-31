@@ -1,10 +1,10 @@
 ---
-title: 'GSA mileage rate 2026: 76¢ by car from July 1, 72.5¢ before'
-description: 'GSA''s 2026 rates for federal travel: 76¢ a mile by car from July 1, 72.5¢ before, the lower rate when a government car was available, and how claims work.'
+title: 'GSA mileage rate 2027: 76.5¢ by car, and the 2026 rates'
+description: 'GSA''s rates for federal travel: 76.5¢ a mile by car from January 1, 2027, 72.5¢ then 76¢ in 2026, the lower rate when a government car was available, and how claims work.'
 translation: gsa-mileage-rate
 type: guide
 published: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-31
 factCheck: DAPP-688
 download: "Roulekm logs each work trip with its date, places, purpose and miles, and totals your car's miles at the IRS rate for each trip's date."
 related: [calculate-mileage-reimbursement, irs-mileage-rates, mileage-reimbursement-form]
@@ -118,7 +118,48 @@ sources:
       The newest bulletins listed are "FTR Bulletin 27-01 Fiscal Year 2027 Continental United States (CONUS) Per Diem
       Reimbursement Rates", then the "Midyear Adjustment to the Calendar Year (CY) 2026 Privately Owned Vehicle (POV)
       Mileage Reimbursement Rates" (26-03): no 2027 mileage bulletin.
-# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 8). Every page
+  - title: 'GSA Bulletin FTR 27-02, Calendar Year (CY) 2027 Privately Owned Vehicle (POV) Mileage Reimbursement Rates and Standard Mileage Rate for Moving Purposes (Relocation Allowances)'
+    publisher: U.S. General Services Administration, Office of Government-wide Policy (gsa.gov)
+    url: https://www.gsa.gov/policy-regulations/regulations/federal-travel-regulation/ftr-and-related-files/gsa-bulletin-ftr-2702
+    source_date: 2026-12-28 (page last updated 2026-12-30)
+    read: 2026-12-31
+    supports: >-
+      "Pursuant to FTR § 301-10.301, the POV rate will be 76.5 cents per mile, the privately owned airplane rate will be
+      $1.91 per mile, and the privately owned motorcycle rate will be 74.5 cents per mile. Pursuant to FTR § 301-10.306,
+      the POA rate when a Government-furnished automobile is available and authorized will be 22.5 cents per mile.
+      Pursuant to FTR § 302-4.300, the POV standard mileage rate for moving purposes will be 22.5 cents per mile."
+      "applies to travel and relocation performed on or after January 1, 2027, through December 31, 2027." "As required
+      by statute, GSA sets the POA mileage reimbursement rate as the single standard mileage rate established by the
+      Internal Revenue Service (IRS)."
+  - title: 'Mileage reimbursements (read on 2026-12-31)'
+    publisher: U.S. General Services Administration (gsa.gov), Travel
+    url: https://www.gsa.gov/travel/mileage-reimbursements
+    source_date: 2026-12-30 (last updated)
+    read: 2026-12-31
+    supports: >-
+      "Current mileage rates for official travel on or after January 1, 2027": Automobile (authorized, or no
+      government-owned automobile authorized or available) "$0.765 per mile"; Automobile (government-owned automobile
+      authorized and available, own automobile chosen) "$0.225 per mile"; Motorcycle "$0.745 per mile"; Airplane "$1.91
+      per mile"; "Automobile – for work-related move" "$0.225 per mile". "For example, 100 miles in your own automobile
+      at $0.765 per mile = $76.50." "Each rate stays in effect until the date listed in the row above it."
+  - title: 'Notice 2027-2, 2027 Standard Mileage Rates'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/pub/irs-drop/n-27-02.pdf
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      Section 3: "The standard mileage rate for transportation or travel expenses for 2027 is 76.5 cents per mile for
+      all miles of business use". Section 7: effective for "deductible transportation expenses paid or incurred on or
+      after January 1, 2027".
+  - title: 'IR-2026-155, IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027'
+    publisher: Internal Revenue Service (irs.gov)
+    url: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027
+    source_date: 2026-12-28
+    read: 2026-12-31
+    supports: >-
+      "Beginning Jan. 1, 2027, the standard mileage rates for the use of a car, van, pickup or panel truck will be: 76.5
+      cents per mile driven for business use". "Notice 2027-2 PDF contains the optional 2027 standard mileage rates".
+# The CE-FACT-CHECK record (apps-fact-check, section 3). Sources are numbered in the order above (1 to 12). Every page
 # was read on 2026-12-20 with curl: gsa.gov (1, 2, 3, 8), the eCFR versioner API for title 41 at its latest issue date
 # 2026-12-17 (4, 5) and irs.gov (6, 7) answered 200. Not readable: the U.S. Code text of 5 U.S.C. 5707
 # (uscode.house.gov answered 404 on the URL tried, govinfo.gov a redirect), so the guide states the IRS link only as
@@ -134,14 +175,23 @@ sources:
 # Wording limits kept: the GSA page says to use the rate "that applied when your travel began", Bulletin 26-03 says
 # "travel ... performed on or after July 1, 2026": the guide quotes both and its example uses one-day trips only. No
 # source read says which other employers (contractors, states, companies) pay the GSA rate, so the guide names none and
-# speaks of them only in the conditional. No source read gives a date or amount for 2027, so the guide gives none. The
+# speaks of them only in the conditional. The
 # uniformed services' travel rules weren't read, so the guide doesn't mention them.
+# DAPP-807 (2026-12-31), a correction, not a new guide: GSA published its 2027 rates (Bulletin FTR 27-02, December 28,
+# 2026) and the IRS its 2027 rate (Notice 2027-2, IR-2026-155). The title, H1, description, first paragraph, a new 2027
+# table, the "which rate fits" bullets, the IRS link, GSA's example ($0.765 now) and the Roulekm sentence now follow
+# them; the 2026 table's second column now ends on December 31, 2026; the "no 2027 rate yet" section and claim are gone,
+# and so is the line above saying no source gives a 2027 amount. Read with curl on 2026-12-31 (gsa.gov and irs.gov
+# answered 200; the notice with pdftotext): 9 (the bulletin, the legal instrument) and 10 (GSA's page drawn from it, one
+# publisher, as for 2026) are new; 11 and 12 are the IRS's. GSA's page now dates its July 2026 history row "Jun. 1,
+# 2026"; Bulletin FTR 26-03 (source 2) says "on or after July 1, 2026", so the guide keeps July 1. Source 1 keeps its
+# 2026-12-20 reading for the 2026 claims; 8 (the bulletin list) is no longer cited: it only showed no 2027 bulletin.
 citations:
   - claim: 'GSA POV mileage rates for official travel on or after July 1, 2026: automobile 76 cents (an automobile was authorized, or no government-owned automobile was authorized or available); 23.5 cents (a government-owned automobile was authorized and available, but the employee chose their own); motorcycle 74 cents; airplane $1.935 (nautical miles converted to statute miles, 1 NM = 1.15077945 SM); automobile for a work-related move 23.5 cents. Bulletin 26-03 applies them to travel performed July 1 to December 31, 2026.'
     topic: money
     period: travel on or after 2026-07-01, through 2026-12-31
     sources: [1, 2, 4]
-    recheck: 2027-01-05 (the 2027 rates), then each January and July
+    recheck: none (past period)
     checked: 2026-12-20 by content-editor
   - claim: 'GSA POV mileage rates for travel January 1 to June 30, 2026: automobile 72.5 cents; 20.5 cents with a government automobile authorized and available; motorcycle 70.5 cents; airplane $1.78; moving 20.5 cents. 2025: 70 cents, 21 cents, 68 cents, $1.75.'
     topic: money
@@ -161,11 +211,11 @@ citations:
     sources: [5, 1]
     recheck: 2027-12-20
     checked: 2026-12-20 by content-editor
-  - claim: 'GSA''s bulletins: as required by 5 U.S.C. 5707, GSA sets the privately owned automobile rate as the single standard mileage rate established by the IRS, and adjusted it from July 1, 2026 to reflect the IRS midyear increase; the lower rate (government automobile available) and the moving rate are set as the IRS operating cost standards; GSA reviews the airplane and motorcycle rates itself. The IRS business rate for 2026 is 72.5 cents (January 1 to June 30) and 76 cents (July 1 to December 31).'
+  - claim: 'GSA''s bulletins: as required by 5 U.S.C. 5707, GSA sets the privately owned automobile rate as the single standard mileage rate established by the IRS, and adjusted it from July 1, 2026 to reflect the IRS midyear increase; the lower rate (government automobile available) and the moving rate are set as the IRS operating cost standards; GSA reviews the airplane and motorcycle rates itself. The IRS business rate for 2026 is 72.5 cents (January 1 to June 30) and 76 cents (July 1 to December 31). For 2027, GSA''s automobile rate and the IRS business rate are both 76.5 cents.'
     topic: money
-    period: calendar year 2026
-    sources: [2, 3, 6]
-    recheck: 2027-01-05
+    period: calendar years 2026 and 2027
+    sources: [2, 3, 6, 9, 11, 12]
+    recheck: 2027-07-01
     checked: 2026-12-20 by content-editor
   - claim: 'In IRS Publication 463, "the federal rate" for car expenses is figured using the standard mileage rate or a FAVR rate.'
     topic: tax
@@ -173,18 +223,18 @@ citations:
     sources: [7]  # single source: the IRS's own definition
     recheck: 2027-03-01 (the 2026 edition)
     checked: 2026-12-20 by content-editor
-  - claim: 'How a claim is worked out: GSA''s steps (which case applies, keep a record of the miles, miles times the rate, e.g. 100 miles x $0.76 = $76.00, claim through the agency''s travel reimbursement process, check with the travel office before using a POV; reimbursement may depend on whether the agency authorized or approved the POV). FTR: authorized transportation expenses for official travel (301-10.1); the agency selects the most advantageous method (301-10.3); usually traveled route, extra costs borne by the employee unless a different route is authorized as officially necessary (301-10.4); distance from standard highway mileage guides or odometer readings (301-10.300); parking, ferry, bridge, road and tunnel fees paid on top, fuel, repairs, insurance and the rest included (301-10.302); one traveler paid per car, no deduction if passengers share costs (301-10.303); terminal parking up to a taxi, TNC or innovative mobility technology company fare (301-10.304); unauthorized method limited to the constructive cost (301-10.305); POV instead of a government automobile at a constructive rate published in an FTR bulletin (301-10.306).'
+  - claim: 'How a claim is worked out: GSA''s steps (which case applies, keep a record of the miles, miles times the rate, e.g. 100 miles x $0.765 = $76.50, claim through the agency''s travel reimbursement process, check with the travel office before using a POV; reimbursement may depend on whether the agency authorized or approved the POV). FTR: authorized transportation expenses for official travel (301-10.1); the agency selects the most advantageous method (301-10.3); usually traveled route, extra costs borne by the employee unless a different route is authorized as officially necessary (301-10.4); distance from standard highway mileage guides or odometer readings (301-10.300); parking, ferry, bridge, road and tunnel fees paid on top, fuel, repairs, insurance and the rest included (301-10.302); one traveler paid per car, no deduction if passengers share costs (301-10.303); terminal parking up to a taxi, TNC or innovative mobility technology company fare (301-10.304); unauthorized method limited to the constructive cost (301-10.305); POV instead of a government automobile at a constructive rate published in an FTR bulletin (301-10.306).'
     topic: law
-    period: no figure apart from GSA's example (FTR as of 2026-12-17; GSA page of 2026-11-18)
-    sources: [4, 1]
+    period: no figure apart from GSA's example (FTR as of 2026-12-17; GSA page of 2026-12-30)
+    sources: [4, 10, 1]
     recheck: 2027-07-01
     checked: 2026-12-20 by content-editor
-  - claim: 'No 2027 rate yet on 2026-12-20: GSA''s page shows the July 1, 2026 rates as current, Bulletin 26-03 runs through December 31, 2026, GSA''s bulletin list has no 2027 mileage bulletin (its newest, 27-01, is per diem), the IRS page has no 2027 rate. GSA publishes the rates in an FTR bulletin and on gsa.gov/mileage (301-10.301).'
+  - claim: 'GSA POV mileage rates for travel and relocation performed January 1 to December 31, 2027 (Bulletin FTR 27-02, dated December 28, 2026): automobile 76.5 cents; 22.5 cents when a government-furnished automobile is available and authorized (the employee chose their own); motorcycle 74.5 cents; airplane $1.91; automobile for a work-related move 22.5 cents. GSA''s page shows them as the current rates for official travel on or after January 1, 2027.'
     topic: money
-    period: as of 2026-12-20
-    sources: [1, 2, 8, 6, 4]
-    recheck: on publish day (2026-12-21), then 2027-01-05
-    checked: 2026-12-20 by content-editor
+    period: travel 2027-01-01 to 2027-12-31
+    sources: [9, 10]
+    recheck: 2027-07-01 (GSA adjusted its rate mid-year in 2026)
+    checked: 2026-12-31 by content-editor (DAPP-807)
   - claim: 'Example (fictional): one-day trips; June 16, 2026, 84 miles at $0.725 = $60.90; June 25, 2026, 46 miles at $0.205 = $9.43; July 8, 2026, 120 miles at $0.76 = $91.20 plus a $6.00 toll; July 21, 2026, 58 miles at $0.235 = $13.63; mileage $175.16, with the toll $181.16.'
     topic: money
     period: travel in June and July 2026
@@ -199,21 +249,35 @@ citations:
     checked: 2026-12-20 by content-editor
 ---
 
-**For official travel on or after July 1, 2026, the GSA mileage rate for your own car is 76 cents a mile. From
-January 1 to June 30, 2026, it was 72.5 cents.** That's the rate when an automobile was authorized, or when no
-government-owned automobile was authorized or available. **If a government-owned automobile was authorized and
-available and you chose to drive your own, the rate is 23.5 cents a mile from July 1, 2026 (20.5 cents before).** GSA
-says to use the rate that applied when your travel began.
+**For official travel from January 1 to December 31, 2027, the GSA mileage rate for your own car is 76.5 cents a
+mile. In 2026 it was 72.5 cents to June 30 and 76 cents from July 1 to December 31.** That's the rate when an
+automobile was authorized, or when no government-owned automobile was authorized or available. **If a government-owned
+automobile was authorized and available and you chose to drive your own, the rate is 22.5 cents a mile in 2027 (23.5
+cents from July 1, 2026, 20.5 cents before).** GSA says to use the rate that applied when your travel began.
 
 The U.S. General Services Administration (GSA) sets these rates for official travel under the Federal Travel
-Regulation (FTR). Below: every 2026 rate, which one fits your trip, how a claim is worked out, a worked example and
-what to check with your travel office. The rates and rules are as GSA and the FTR put them, checked on December 20,
-2026.
+Regulation (FTR). Below: the 2027 and 2026 rates, which one fits your trip, how a claim is worked out, a worked
+example and what to check with your travel office. The rates and rules are as GSA and the FTR put them, checked on
+December 20, 2026, and the 2027 rates on December 31, 2026.
+
+## GSA mileage rates for 2027
+
+| Your own vehicle | When | Jan. 1 – Dec. 31, 2027 |
+| ---------------- | ---- | ---------------------: |
+| Automobile | An automobile was authorized, or no government-owned automobile was authorized or available | $0.765 |
+| Automobile | A government-owned automobile was authorized and available, but you chose your own | $0.225 |
+| Motorcycle | | $0.745 |
+| Airplane | Nautical miles converted to statute miles (1 NM = 1.15077945 statute miles) | $1.91 |
+| Automobile, work-related move | Moving for the job (relocation) | $0.225 |
+
+All rates are per mile. GSA's Bulletin FTR 27-02, dated December 28, 2026, applies them to travel and relocation
+performed on or after January 1, 2027, through December 31, 2027, and GSA's "Mileage reimbursements" page shows them as
+its current rates.
 
 ## GSA mileage rates for 2026
 
-| Your own vehicle | When | Jan. 1 – June 30, 2026 | From July 1, 2026 |
-| ---------------- | ---- | ---------------------: | ----------------: |
+| Your own vehicle | When | Jan. 1 – June 30, 2026 | July 1 – Dec. 31, 2026 |
+| ---------------- | ---- | ---------------------: | ---------------------: |
 | Automobile | An automobile was authorized, or no government-owned automobile was authorized or available | $0.725 | $0.76 |
 | Automobile | A government-owned automobile was authorized and available, but you chose your own | $0.205 | $0.235 |
 | Motorcycle | | $0.705 | $0.74 |
@@ -241,12 +305,12 @@ policy: see our guide to [mileage reimbursement in Oregon](/en/guides/oregon-mil
 
 ## Which rate fits your trip
 
-- **Your own car: 76 cents** from July 1, 2026, when an automobile was authorized or no
-  government-owned automobile was authorized or available.
-- **Your own car when a government car was available: 23.5 cents.** The FTR pays a "constructive" rate, limited to
+- **Your own car: 76.5 cents** in 2027 (76 cents from July 1 to December 31, 2026), when an automobile was authorized
+  or no government-owned automobile was authorized or available.
+- **Your own car when a government car was available: 22.5 cents** in 2027 (23.5 cents from July 1, 2026). The FTR pays a "constructive" rate, limited to
   what using a government-furnished automobile would have cost, and GSA publishes it in an FTR bulletin (FTR §
   301-10.306).
-- **A motorcycle: 74 cents. A plane: $1.935**, with the distance from Federal Aviation Administration charts and
+- **A motorcycle: 74.5 cents. A plane: $1.91** in 2027 (74 cents and $1.935 from July 1, 2026), with the distance from Federal Aviation Administration charts and
   nautical miles converted to statute miles (§ 301-10.300).
 - **The date:** GSA says to use the rate that applied when your travel began. A June trip stays at the June rate.
 
@@ -261,7 +325,7 @@ for the trip.
 GSA's bulletins say that, as required by 5 U.S.C. § 5707, GSA sets the privately owned automobile rate as the single
 standard mileage rate established by the IRS. When the IRS raised its rate for the second half of 2026, GSA adjusted
 its automobile rate from July 1 (Bulletin FTR 26-03). So for 2026 the amounts are the same: 72.5 cents, then 76 cents,
-the IRS business rate. For the lower rate (government car available) and the moving rate, GSA uses what it calls the
+the IRS business rate. For 2027 both are 76.5 cents (Bulletin FTR 27-02 and IRS Notice 2027-2). For the lower rate (government car available) and the moving rate, GSA uses what it calls the
 IRS's operating cost standards, and it reviews the motorcycle and airplane rates itself.
 
 If you searched for "federal mileage rate 2026" and meant the IRS rate, every IRS rate and date is on our page of
@@ -274,7 +338,7 @@ is the rate behind the tax treatment explained in our guide on
 
 GSA's steps: check which situation applies to you, keep a record of the miles you drive for official travel, multiply
 the miles by the rate, and submit the claim through your agency's travel reimbursement process. GSA's own example: 100
-miles in your own automobile at $0.76 a mile is $76.00. The FTR adds the details:
+miles in your own automobile at $0.765 a mile is $76.50. The FTR adds the details:
 
 - **The distance** for a car or motorcycle is the one in paper or electronic standard highway mileage guides, or the
   actual miles driven from your odometer readings (§ 301-10.300).
@@ -296,7 +360,7 @@ purposes is a separate question, covered in our guide to
 
 So a claim needs, for each trip, the date it began, the miles, and which case applied. Roulekm (coming soon to iPhone
 and Android) logs each work trip with its date, start, end, purpose and miles, per vehicle, and totals a car's miles at
-the IRS business rate for each trip's date: 72.5 cents through June 30, 2026 and 76 cents from July 1, the same amounts
+the IRS business rate for each trip's date: for 2026, 72.5 cents through June 30 and 76 cents from July 1, the same amounts
 as GSA's 2026 automobile rate. Roulekm Pro exports the year's log as a PDF or a CSV to keep with your vouchers. It
 doesn't apply GSA's lower rate for when a government car was available, or the motorcycle or airplane rates, and it
 files nothing with your agency's travel system; the start and end are what you type.
@@ -323,13 +387,6 @@ rate.
 
 This only shows the arithmetic. Your agency's travel office checks your own voucher, and your travel authorization
 decides which case applies to each trip.
-
-## The 2027 GSA mileage rate
-
-As of December 20, 2026, no 2027 rate has been published. GSA's mileage page still shows the July 1, 2026 rates as
-current, Bulletin FTR 26-03 covers travel through December 31, 2026, and the IRS's standard mileage rates page has no
-2027 rate yet. Under the FTR, GSA publishes the rates in an FTR bulletin and on its website at gsa.gov/mileage
-(§ 301-10.301). This page will be updated when the 2027 rates are out.
 
 ## What to check for your own case
 
