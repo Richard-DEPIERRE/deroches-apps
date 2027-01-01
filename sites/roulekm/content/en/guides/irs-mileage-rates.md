@@ -352,7 +352,9 @@ Older years are on the IRS's Standard mileage rates page.
   business miles you account for stays out of your taxable wages; above the rate, the extra is taxable. The plan rules
   are in our guide on [whether mileage reimbursement is taxable](/en/guides/is-mileage-reimbursement-taxable/), and
   the calculation itself, trip by trip, in our guide to
-  [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/).
+  [how to calculate mileage reimbursement](/en/guides/calculate-mileage-reimbursement/). Some employers pay only for
+  gas instead: how that compares with the IRS rate is in our guide to
+  [the gas reimbursement rate](/en/guides/gas-reimbursement/).
 - **Civilian employees of federal executive agencies on official travel** are reimbursed at GSA's rates under the
   Federal Travel Regulation: see [the GSA mileage rate for federal travel](/en/guides/gsa-mileage-rate/).
 - **Texas state employees** driving their own car on state business are reimbursed at up to a rate Texas law ties to
