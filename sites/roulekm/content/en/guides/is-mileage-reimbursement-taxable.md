@@ -365,6 +365,9 @@ reimbursement itself adds up are in our guide to
   and the part above it as wages in boxes 1, 3 and 5, with income tax withholding, social security and Medicare tax.
   Rev. Proc. 2019-46 doesn't require the plan to take back that extra for miles you accounted for: it's taxed instead.
 
+A per-mile amount for gas only follows the same rule as any other rate per mile; how one is worked out is in our guide
+to [gas reimbursement](/en/guides/gas-reimbursement/).
+
 **The rate for 2026 depends on the dates.** The IRS business rate is **72.5 cents a mile** (Notice 2026-10) for mileage
 paid to you before July 1, 2026, or for driving before that date, and **76 cents a mile** when both the driving and the
 payment are on or after July 1, 2026: Announcement 2026-11 raised the rate and set these dates. Those are the rates the IRS published, checked on
