@@ -575,6 +575,8 @@ asks whether your evidence is written. What each entry needs, what counts as bus
 [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/). Where the commute ends and business driving
 starts, case by case, is in our guide to [commuting vs business miles](/en/guides/commuting-vs-business-miles/). Driving for work in the UK? HMRC has its own
 rules: see our guide to the [self-employed mileage claim, the UK rule](/en/guides/self-employed-mileage-claim/).
+How to keep the log going through the year, trip by trip and week by week, is in our guide to
+[how to track mileage for taxes](/en/guides/how-to-track-mileage-for-taxes/).
 
 ## What to check with the IRS or a tax professional
 
