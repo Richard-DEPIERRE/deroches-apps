@@ -363,6 +363,8 @@ business and what's commuting: you choose which trips to log.
   [Form 2106, whose vehicle part asks for business, commuting and other miles](/en/guides/form-2106/) too.
 - **The log.** Commuting stays out of the business log, but it still counts in the car's total miles for the year.
   What each entry needs is in our guide to [IRS mileage log requirements](/en/guides/irs-mileage-log-requirements/).
+  A routine for keeping the log all year, odometer readings included, is in our guide to
+  [how to track mileage for taxes](/en/guides/how-to-track-mileage-for-taxes/).
 
 ## Common mistakes
 

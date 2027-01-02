@@ -290,7 +290,9 @@ People often search for a "contemporaneous mileage log". Here is what the IRS te
   each month, with invoices showing the same pattern in the other weeks.
 
 In practice, a log written after each trip, or at the end of each week, is the kind of record the IRS describes. A
-log rebuilt from memory at tax time needs strong supporting evidence to carry the same weight.
+log rebuilt from memory at tax time needs strong supporting evidence to carry the same weight. Which method to use and
+a routine that keeps the log timely are in our guide to
+[how to track mileage for taxes](/en/guides/how-to-track-mileage-for-taxes/).
 
 ## What counts as business miles, and what doesn't
 
